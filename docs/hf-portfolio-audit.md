@@ -1,0 +1,68 @@
+# Hugging Face publication audit
+
+**Reviewed:** 2026-12-05  
+**GitHub source:** [senanurcetin/senanurcetin](https://github.com/senanurcetin/senanurcetin)  
+**Hugging Face account:** [@senanurcetin](https://huggingface.co/senanurcetin)
+
+## Scope
+
+The current public GitHub inventory contains **15 active original project repositories** and one active collaborative fork relevant to the portfolio. The private repositories, archived coursework and upstream open-source forks are not presented as independent portfolio projects.
+
+The Hugging Face account currently has **six discoverable model repositories** and **four discoverable Spaces**. The profile summary page has shown a different model count from the direct repository lookup; this catalogue uses the individually verified repository IDs.
+
+## Existing models — retain, do not duplicate
+
+| Model repository | Type | Audit decision |
+| --- | --- | --- |
+| [ms-capital-market-forecasting](https://huggingface.co/senanurcetin/ms-capital-market-forecasting) | Joblib / LightGBM / XGBoost | Existing card documents the v4 ensemble, walk-forward evaluation, leaderboard gap and research-only boundary. Keep the existing weights and card; do not overwrite them with a GitHub README mirror. |
+| [ai4i-failure-hgb](https://huggingface.co/senanurcetin/ai4i-failure-hgb) | ONNX tabular classifier | Existing card documents the AI4I holdout, input order and synthetic-data limitation. The GitHub project tracks a separate scikit-learn pickle artifact; do not replace the ONNX model blindly. |
+| [aptos-retinopathy-grader](https://huggingface.co/senanurcetin/aptos-retinopathy-grader) | ONNX image classifier | Existing card distinguishes the published five-fold ensemble from later research arms and states that it is not a medical device. Preserve this separation. |
+| [neu-steel-defect-resnet18](https://huggingface.co/senanurcetin/neu-steel-defect-resnet18) | ONNX image classifier | Existing card includes input contract and image-degradation stress tests. Preserve the benchmark-saturation caveat. |
+| [transfermarkt-value-change-lgbm](https://huggingface.co/senanurcetin/transfermarkt-value-change-lgbm) | LightGBM regression | Existing card reports the future-time test and persistence baseline. Source is a collaborative fork; keep attribution visible. |
+| [fraud-risk-intelligence-lightgbm](https://huggingface.co/senanurcetin/fraud-risk-intelligence-lightgbm) | LightGBM classification | Existing model repository is present and linked to the IEEE-CIS source project. Preserve the time-split and historical-ranking scope. |
+
+No existing model weights were changed during this audit. Existing cards contain task-specific input contracts, benchmark context and limitations; replacing them with generic repository READMEs would remove useful model-level evidence.
+
+## Existing Spaces — retain and index
+
+| Space | Source | Audit decision |
+| --- | --- | --- |
+| [Machine Failure Risk](https://huggingface.co/spaces/senanurcetin/ai4i-failure-risk) | Smart Factory | Existing browser demo; synthetic AI4I records. |
+| [Steel Defect Classifier](https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo) | Visual QC | Existing browser demo; NEU-CLS saturation and stress-test limits remain important. |
+| [APTOS Retinopathy Referral](https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral) | APTOS | Existing browser demo; research only, not for clinical use. |
+| [GS Quant Risk](https://huggingface.co/spaces/senanurcetin/gs-quant-risk) | [Archived GitHub source](https://github.com/senanurcetin/gs-quant) | Space was publicly observed as running, but its source repository is archived. Do not label it a current active GitHub project without a source-parity review. |
+
+The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) contains six selected items, not the full current catalogue. The new portfolio Space indexes all six model repositories and all four Spaces without duplicating them.
+
+## Missing publication candidate
+
+The Smart Factory repository tracks `analysis/artifacts/rul_model.pkl` for the separate NASA C-MAPSS FD001 RUL study. It is not one of the six existing model repositories. Its published study reports RMSE 18.05 cycles versus 49.82 for a naive baseline.
+
+This is a candidate for a new model repository, but the artifact is a Python pickle. It must not be uploaded as an opaque binary without validating the exact feature contract, serialization dependencies, model provenance and safe loading guidance. An ONNX export with numerical parity tests is preferred if the estimator converter supports the complete preprocessing/model pipeline. No conversion or upload is claimed as completed.
+
+## New static portfolio Space prepared in this branch
+
+Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/senanurcetin/nexus-project-portfolio)
+
+- Static HTML Space; no Gradio/Docker compute required.
+- Lists 15 active original public projects and one separately attributed collaborative fork.
+- Links six existing model repositories and four existing Spaces.
+- Displays project evidence and limitations together.
+- Does not copy raw datasets, private content, credentials or model weights.
+- GitHub is the source of truth for the curated manifest.
+- The workflow uploads only `README.md`, `index.html` and generated `portfolio.json`. It does not delete remote files.
+- Pull requests validate the manifest but do not publish. Publication runs only on `main` or a manual workflow dispatch.
+
+## Required user action
+
+The currently connected Hugging Face OAuth credential has `read-repos` and `jobs`, but no repository-write permission. Therefore this chat cannot directly create the new Space, update existing model repositories or modify the collection.
+
+After reviewing and merging the pull request:
+
+1. Create a Hugging Face access token with repository write permission. Prefer the narrowest permission that allows creating the target Space and updating only the intended repositories.
+2. In the GitHub profile repository, open **Settings → Secrets and variables → Actions**.
+3. Add a repository secret named `HF_TOKEN`.
+4. Open **Actions → Hugging Face Portfolio Sync → Run workflow**.
+5. Verify that [the new Space](https://huggingface.co/spaces/senanurcetin/nexus-project-portfolio) contains the expected three files and reaches the Running state.
+
+Do not paste the token into chat, an issue, a commit or a source file.
