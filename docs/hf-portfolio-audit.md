@@ -1,14 +1,25 @@
 # Hugging Face publication audit
 
-**Reviewed:** 2026-12-05  
+**Reviewed:** 2026-12-06  
 **GitHub source:** [senanurcetin/senanurcetin](https://github.com/senanurcetin/senanurcetin)  
 **Hugging Face account:** [@senanurcetin](https://huggingface.co/senanurcetin)
 
 ## Scope
 
-The current public GitHub inventory contains **15 active original project repositories** and one active collaborative fork relevant to the portfolio. The private repositories, archived coursework and upstream open-source forks are not presented as independent portfolio projects.
+The current public GitHub inventory contains **17 active original project repositories** and one active collaborative fork relevant to the portfolio. The private repositories, archived coursework and upstream open-source forks are not presented as independent portfolio projects.
 
 The Hugging Face account currently has **six discoverable model repositories** and **four discoverable Spaces**. The profile summary page has shown a different model count from the direct repository lookup; this catalogue uses the individually verified repository IDs.
+
+## GitHub inventory reconciliation
+
+A two-page search of the account returned **125 repositories**. Of these, **31 are active and public**. The 12 active upstream-library forks (including Altair, cuDF, Folium, hvPlot, Narwhals, Plotnine, seaborn, sktime, xarray, Vega-Lite and pyjanitor) are not represented as independent authored projects; the profile README repository is also excluded. The portfolio therefore includes **17 active original projects and one separately attributed collaborative fork**.
+
+Two active original repositories were missing from the first catalogue and have now been added:
+
+| Repository | Portfolio role | Verified evidence | Limitation |
+| --- | --- | --- | --- |
+| [claude-code-workflows](https://github.com/senanurcetin/claude-code-workflows) | AI engineering and developer tooling | MIT-licensed Claude Code skills and agent templates; README links to public upstream contributions and reviewable PR evidence | Templates and workflow guidance, not a hosted autonomous agent; upstream PR status must be checked before claiming acceptance |
+| [offline-jsonl-workshop](https://github.com/senanurcetin/offline-jsonl-workshop) | Data quality and validation | Published [jsonl-utf8-guard package](https://pypi.org/project/jsonl-utf8-guard/), red/green regression demo, bounded UTF-8 JSONL parser and SHA-256 release verifier | Offline file validator and workshop, not a hosted ingestion platform |
 
 ## Existing models — retain, do not duplicate
 
@@ -45,7 +56,7 @@ This is a candidate for a new model repository, but the artifact is a Python pic
 Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/senanurcetin/nexus-project-portfolio)
 
 - Static HTML Space; no Gradio/Docker compute required.
-- Lists 15 active original public projects and one separately attributed collaborative fork.
+- Lists 17 active original public projects and one separately attributed collaborative fork.
 - Links six existing model repositories and four existing Spaces.
 - Displays project evidence and limitations together.
 - Does not copy raw datasets, private content, credentials or model weights.
