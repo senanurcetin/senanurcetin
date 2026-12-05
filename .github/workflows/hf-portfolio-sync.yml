@@ -1,0 +1,63 @@
+name: Hugging Face Portfolio Sync
+
+on:
+  pull_request:
+    paths:
+      - "docs/hf-portfolio-manifest.json"
+      - "hf-space/**"
+      - "scripts/build_hf_portfolio.py"
+      - "scripts/sync_hf_portfolio.py"
+      - ".github/workflows/hf-portfolio-sync.yml"
+  push:
+    branches: [main]
+    paths:
+      - "docs/hf-portfolio-manifest.json"
+      - "hf-space/**"
+      - "scripts/build_hf_portfolio.py"
+      - "scripts/sync_hf_portfolio.py"
+      - ".github/workflows/hf-portfolio-sync.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-project-portfolio-hf-sync
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Validate portfolio manifest
+        run: python scripts/build_hf_portfolio.py --validate-only
+
+  publish:
+    if: github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Build static Space payload
+        run: python scripts/build_hf_portfolio.py
+      - name: Install Hugging Face Hub client
+        run: python -m pip install --disable-pip-version-check "huggingface_hub>=0.34,<2"
+      - name: Publish and verify Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/sync_hf_portfolio.py
