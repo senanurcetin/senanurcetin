@@ -53,9 +53,19 @@ Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/s
 - The workflow uploads only `README.md`, `index.html` and generated `portfolio.json`. It does not delete remote files. It also adds the known model and Space IDs to the existing collection with duplicate-safe `exists_ok=True` calls.
 - Pull requests validate the manifest but do not publish. Publication runs only on `main` or a manual workflow dispatch.
 
+## Local NEXUS credential and execution audit
+
+The local NEXUS services were already running on loopback ports 8765 (console), 8766 (voice), 8787 (bridge), 5173 (face/UI) and 3000 (DevOps). They were reused without restart.
+
+The local Hugging Face cache contains one named login, `oauth-senanurcetin`. The Hub client authenticated it as `senanurcetin`, with auth type `oauth`; no personal access token (PAT) was present in the cached token list. The active NEXUS connector policy exposes only `huggingface.read_status`, and its least-privilege rule explicitly specifies read-only repository access. A read-only query for the target portfolio Space returned HTTP 404. No Hugging Face write operation was attempted.
+
+The local GitHub encrypted store contains a file corresponding to the credential name `NEXUS_GITHUB_TOKEN`; the secret value was not read. SentinelX runs as a service account while the keystore uses current-user DPAPI protection, so the service cannot unwrap the owner's credential. Independently, the local GitHubDev configuration allowlists only `senanurcetin/claude-code-workflows`, `senanurcetin/ChemView` and `senanurcetin/PlantLog-MERN`. Its signed policy expired on 2026-11-19 and does not authorize `senanurcetin/senanurcetin`. That local write path cannot be used for PR #55 without an owner-authorized policy renewal.
+
+PR #55 remains open and unmerged. Both **Docs Check** and **Hugging Face Portfolio Sync** validation passed on the current PR head; the publish job correctly did not run for the pull-request event.
+
 ## Required user action
 
-The currently connected Hugging Face OAuth credential has `read-repos` and `jobs`, but no repository-write permission. Therefore this chat cannot directly create the new Space, update existing model repositories or modify the collection.
+The available local Hugging Face credential is OAuth/read-only, not a repository-write token. Therefore the new Space and collection cannot yet be published from the local NEXUS credential.
 
 After reviewing and merging the pull request:
 
