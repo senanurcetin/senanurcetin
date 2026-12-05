@@ -43,7 +43,7 @@ No existing model weights were changed during this audit. Existing cards contain
 | [APTOS Retinopathy Referral](https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral) | APTOS | Existing browser demo; research only, not for clinical use. |
 | [GS Quant Risk](https://huggingface.co/spaces/senanurcetin/gs-quant-risk) | [Archived GitHub source](https://github.com/senanurcetin/gs-quant) | Space was publicly observed as running, but its source repository is archived. Do not label it a current active GitHub project without a source-parity review. |
 
-The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) contains six selected items, not the full current catalogue. The publication workflow now idempotently adds all six model repositories, all four existing Spaces and the new portfolio Space to that collection. It never removes existing collection items.
+The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) currently contains six items: four models and two Spaces. It is missing the APTOS and Transfermarkt model repositories plus the APTOS and GS Quant Spaces. The publication workflow adds those four missing items and the new portfolio Space with duplicate-safe `exists_ok=True` calls. It never removes existing collection items.
 
 ## Missing publication candidate
 
@@ -68,7 +68,7 @@ Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/s
 
 The local NEXUS services were already running on loopback ports 8765 (console), 8766 (voice), 8787 (bridge), 5173 (face/UI) and 3000 (DevOps). They were reused without restart.
 
-The local Hugging Face cache contains the `oauth-senanurcetin` login. The connected Hugging Face OAuth account is `senanurcetin`; its current scopes are `jobs`, `openid`, `profile`, `read-mcp` and `read-repos`. It has no `write-repos` or `write-collections` scope. A read-only query for the target portfolio Space returned HTTP 404.
+The local Hugging Face cache contains the `oauth-senanurcetin` login. The connected Hugging Face OAuth account is `senanurcetin`; its current scopes are `jobs`, `openid`, `profile`, `read-mcp` and `read-repos`. It has no `write-repos` or `write-collections` scope. A read-only query for the target portfolio Space returned HTTP 404. A separate read-only Hub API inventory confirmed exactly six public model repositories and four public Spaces; the existing collection contains six items (four models and two Spaces).
 
 The local NEXUS-JARVIS source does contain a `HuggingFaceReader`, but it exposes only `repo_status()` and performs a GET request. The connector request allowlist for `huggingface.read_status` permits only GET on model, dataset and Space metadata endpoints. The capability matrix mentions `publish_dataset`, but no implementation of that capability is wired in the current connector factory; there is no local model/Space/collection publishing client. The read-closure policy explicitly describes `huggingface.read_status` as read-only, with no write or inference scope.
 
