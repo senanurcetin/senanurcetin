@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "docs" / "hf-portfolio-manifest.json"
 OUTPUT = ROOT / "hf-space" / "portfolio.json"
 TOKEN_PATTERN = re.compile(r"hf_[A-Za-z0-9]{20,}")
-DATE_PATTERN = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
+DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 DEMO_HOSTS = {
     "github.com",
     "senanurcetin.github.io",
@@ -93,7 +93,7 @@ def main() -> int:
     validate(data)
     if not args.validate_only:
         OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-        OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Built {OUTPUT.relative_to(ROOT)}: {len(data['projects'])} projects, {len(data['models'])} models, {len(data['spaces'])} Spaces")
     else:
         print(f"Manifest valid: {len(data['projects'])} projects, {len(data['models'])} models, {len(data['spaces'])} Spaces")
