@@ -15,7 +15,7 @@ This Space is a **portfolio index**, not a model-serving endpoint. It links to t
 
 ## Portfolio scope
 
-- 15 active original public GitHub project repositories
+- 17 active original public GitHub project repositories
 - 1 separately attributed collaborative fork
 - 6 existing Hugging Face model repositories
 - 4 existing Hugging Face Spaces
