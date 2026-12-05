@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "owner": {
     "name": "Senanur Çetin",
     "github": "https://github.com/senanurcetin",
@@ -10,11 +10,128 @@
     "linkedin": "https://www.linkedin.com/in/senanur-cetin/"
   },
   "scope": {
-    "active_original_public_projects": 15,
+    "active_original_public_projects": 17,
     "collaborative_fork_projects": 1,
-    "note": "The catalogue contains 15 active original public repositories and one separately attributed collaborative fork. Archived coursework, private repositories and upstream open-source forks are not presented as independent portfolio projects."
+    "note": "The catalogue contains 17 active original public repositories and one separately attributed collaborative fork. Archived coursework, private repositories, the profile README repository and upstream open-source forks are not presented as independent portfolio projects."
   },
   "projects": [
+    {
+      "id": "APTOS-2019-diabetic-retinopathy",
+      "title": "APTOS — Retinal Grading Under Distribution Shift",
+      "category": "Medical Imaging Research",
+      "source_kind": "original",
+      "summary": "EfficientNet-B0 retinal grading research with shortcut-learning audits, examination-disjoint evaluation and external-cohort analysis.",
+      "evidence": "Historical internal benchmark QWK 0.9098. External referable AUC: 0.984 on IDRiD and 0.819 on Messidor-2. A separate examination-disjoint v2 audit reports adjudicated AUC 0.9435.",
+      "limitations": "Research benchmark only, not a medical device or diagnostic service. External calibration and grade transfer are limited; no prospective clinical utility or regulatory clearance is established.",
+      "repo_url": "https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy",
+      "demo_url": "https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/",
+      "models": [
+        "https://huggingface.co/senanurcetin/aptos-retinopathy-grader"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral"
+      ],
+      "tags": [
+        "medical imaging research",
+        "EfficientNet",
+        "APTOS",
+        "external validation",
+        "ONNX"
+      ]
+    },
+    {
+      "id": "enveda-casmi26",
+      "title": "CASMI26 — Molecular Identification Research",
+      "category": "Scientific ML",
+      "source_kind": "original",
+      "summary": "MS/MS molecular candidate retrieval and ranking with LambdaRank and family-held-out evaluation.",
+      "evidence": "Fresh internal family-held-out MRR@25: C2 0.8388 and C3 0.0373. The purged-reference study reports expanded external C2/C3 MRR 0.4454/0.0466.",
+      "limitations": "Candidate coverage is the main bottleneck. Public examples overlap training; there is no new laboratory acquisition, independent lab replication or final private competition score.",
+      "repo_url": "https://github.com/senanurcetin/enveda-casmi26",
+      "demo_url": "https://github.com/senanurcetin/enveda-casmi26/tree/main/site",
+      "tags": [
+        "mass spectrometry",
+        "cheminformatics",
+        "LambdaRank",
+        "molecular identification",
+        "research"
+      ]
+    },
+    {
+      "id": "ChemView",
+      "title": "ChemView — Chemical Mixing HMI",
+      "category": "Industrial Automation",
+      "source_kind": "original",
+      "summary": "Operator HMI and synthetic digital-twin demonstration for a chemical mixing vessel, including simulated interlocks and numerical checks.",
+      "evidence": "Six seeded synthetic experiments; four computed observables benchmarked against analytical reference solutions; one-second server-side simulation with stale-data warning after six seconds.",
+      "limitations": "Simulation only: no real PLC, Modbus hardware, process plant or certified safety function. Model checks establish consistency with the synthetic equations, not real-world accuracy.",
+      "repo_url": "https://github.com/senanurcetin/ChemView",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/chemview",
+      "tags": [
+        "industrial HMI",
+        "digital twin",
+        "SCADA",
+        "interlocks",
+        "process simulation"
+      ]
+    },
+    {
+      "id": "claude-code-workflows",
+      "title": "Claude Code Workflows — Evidence-First Agent Engineering",
+      "category": "AI Engineering & Developer Tooling",
+      "source_kind": "original",
+      "summary": "Reusable Claude Code skills, AGENTS.md guidance and AI-assistance templates for evidence-first open-source contributions, red/green regression tests and reviewable engineering changes.",
+      "evidence": "MIT-licensed public toolkit with documented upstream contributions across xarray, pyjanitor, SciPy, Altair, DuckDB documentation and plotly.py; it also links to concrete Claude Agent SDK pull requests and a reproducible workshop project.",
+      "limitations": "A skills and workflow-template repository, not a hosted agent or autonomous coding service. Upstream pull-request status must be rechecked before quoting it as merged or accepted.",
+      "repo_url": "https://github.com/senanurcetin/claude-code-workflows",
+      "demo_url": "https://github.com/senanurcetin/claude-code-workflows#readme",
+      "tags": [
+        "Claude Code",
+        "agent skills",
+        "AI-assisted development",
+        "open-source",
+        "TDD",
+        "CI evidence"
+      ]
+    },
+    {
+      "id": "excel-csv-reporting-automation",
+      "title": "Excel/CSV Reporting Automation",
+      "category": "Data Quality & Reporting",
+      "source_kind": "original",
+      "summary": "Auditable Python workflow for validating inconsistent order exports, joining customer dimensions and generating a KPI pack.",
+      "evidence": "Bundled synthetic example: 200 source rows, 192 valid and 8 quarantined; USD 56,975.50 recognized revenue under explicitly stated demo rules.",
+      "limitations": "All sample data is synthetic. Repository code is all-rights-reserved; commercial or white-label reuse requires written agreement.",
+      "repo_url": "https://github.com/senanurcetin/excel-csv-reporting-automation",
+      "demo_url": "https://excel-csv-reporting-automation.vercel.app/",
+      "tags": [
+        "data quality",
+        "Excel",
+        "CSV",
+        "Python",
+        "KPI reporting",
+        "automation"
+      ]
+    },
+    {
+      "id": "football-player-performance-analysis",
+      "title": "Football Player Performance Analytics",
+      "category": "Sports Analytics",
+      "source_kind": "collaborative-fork",
+      "summary": "Collaborative analytics-engineering and valuation research using BigQuery, dbt, Power BI and time-aware modeling; repository is an attributed fork.",
+      "evidence": "Transfermarkt value-change model: log-change R² 0.220, MAE €423,642 and WAPE 15.3%; a no-change baseline already scores 0.967 on next-value R².",
+      "limitations": "Collaborative fork, not presented as an entirely original repository. The high next-value R² is dominated by persistence; change prediction is the more informative metric.",
+      "repo_url": "https://github.com/senanurcetin/football-player-performance-analysis",
+      "model_url": "https://huggingface.co/senanurcetin/transfermarkt-value-change-lgbm",
+      "tags": [
+        "football analytics",
+        "Transfermarkt",
+        "BigQuery",
+        "dbt",
+        "Power BI",
+        "LightGBM"
+      ]
+    },
     {
       "id": "ieee-fraud-detection-analytics",
       "title": "IEEE-CIS Fraud Risk Intelligence",
@@ -35,6 +152,23 @@
       ]
     },
     {
+      "id": "playground-s6e10",
+      "title": "Kaggle Playground S6E10 — Airline Satisfaction",
+      "category": "Kaggle & Tabular ML",
+      "source_kind": "original",
+      "summary": "Airline satisfaction competition work focused on adversarial validation, fold-safe feature engineering and out-of-fold stacking.",
+      "evidence": "Five-fold stack CV AUC 0.96139; public leaderboard snapshot 0.96097. Adversarial validation AUC was approximately 0.500.",
+      "limitations": "Competition ended 31 October 2026. Final/private leaderboard placement has not been independently verified; scores are historical snapshots.",
+      "repo_url": "https://github.com/senanurcetin/playground-s6e10",
+      "tags": [
+        "Kaggle",
+        "classification",
+        "adversarial validation",
+        "stacking",
+        "tabular ML"
+      ]
+    },
+    {
       "id": "ms-capital-market-forecasting",
       "title": "MS Capital Market Forecasting",
       "category": "Financial ML",
@@ -52,6 +186,43 @@
         "walk-forward validation",
         "BigQuery",
         "MLflow"
+      ]
+    },
+    {
+      "id": "nexus-commerce-intelligence",
+      "title": "NEXUS Commerce Intelligence",
+      "category": "Analytics Engineering",
+      "source_kind": "original",
+      "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
+      "evidence": "Olist study rebuilds 99,441 source orders, including 89,860 delivered orders. Weighted month-1 repeat rate is 0.48%; top 10 of 30,015 products contribute 3.46% of item GMV.",
+      "limitations": "The seven-day forecast MAE (41.19) did not beat the seasonal-naive baseline (40.50). Synthetic marketing/finance analyses are kept separate from Olist public-data findings.",
+      "repo_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance",
+      "tags": [
+        "analytics engineering",
+        "dbt",
+        "BigQuery",
+        "Olist",
+        "Power BI",
+        "DuckDB"
+      ]
+    },
+    {
+      "id": "nexus-devops-intelligence",
+      "title": "NEXUS DevOps Intelligence",
+      "category": "Developer Tools",
+      "source_kind": "original",
+      "summary": "Read-only GitHub API explorer for Actions runs, pull requests and exact-commit check evidence, plus a reusable Marketplace action.",
+      "evidence": "Bounded, source-linked workflow and PR samples with explicit partial/unknown states; the Marketplace action summarizes exact-SHA checks without requiring npm installation.",
+      "limitations": "Read-only by design. Samples are bounded and must not be interpreted as a repository-wide reliability rate or service-level agreement.",
+      "repo_url": "https://github.com/senanurcetin/nexus-devops-intelligence",
+      "demo_url": "https://github.com/marketplace/actions/nexus-commit-checks",
+      "tags": [
+        "DevOps",
+        "GitHub Actions",
+        "GitHub API",
+        "CI/CD",
+        "read-only audit"
       ]
     },
     {
@@ -80,89 +251,23 @@
       ]
     },
     {
-      "id": "visual-qc-project",
-      "title": "Visual QC — Steel Defect Inspection",
-      "category": "Computer Vision",
+      "id": "offline-jsonl-workshop",
+      "title": "Offline JSONL Workshop — UTF-8 Validation & Secure Parsing",
+      "category": "Data Quality & Validation",
       "source_kind": "original",
-      "summary": "Steel-surface defect classification, uncertainty-based human review routing, grounded RAG and an operator-facing simulated HMI.",
-      "evidence": "NEU-CLS Random Forest: accuracy 0.939 and macro F1 0.939. Reviewing the top 20% highest-entropy samples captures about 82% of classifier errors. The RAG retriever reports 94.8% hit@4.",
-      "limitations": "The production line is simulated, not a live camera. The separate ResNet-18 benchmark is saturated on NEU-CLS and loses accuracy under blur, noise and resolution stress.",
-      "repo_url": "https://github.com/senanurcetin/visual-qc-project",
-      "demo_url": "https://visual-qc-project-pearl.vercel.app/",
-      "models": [
-        "https://huggingface.co/senanurcetin/neu-steel-defect-resnet18"
-      ],
-      "spaces": [
-        "https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo"
-      ],
+      "summary": "Bilingual, dependency-free Python workshop and CLI for strict UTF-8 JSONL validation, bounded parsing, duplicate-key rejection and red/green regression testing.",
+      "evidence": "Published as the jsonl-utf8-guard package on PyPI; includes a red/green regression demo, SHA-256 release verification and CI-backed tests for malformed, oversized and unsafe JSONL input.",
+      "limitations": "An offline file validator and teaching workshop, not a hosted ingestion service or general-purpose data-quality platform. It reports bounded diagnostics and counts rather than exposing input records.",
+      "repo_url": "https://github.com/senanurcetin/offline-jsonl-workshop",
+      "demo_url": "https://pypi.org/project/jsonl-utf8-guard/",
       "tags": [
-        "computer vision",
-        "steel defects",
-        "NEU-CLS",
-        "RAG",
-        "human review",
-        "quality control"
-      ]
-    },
-    {
-      "id": "APTOS-2019-diabetic-retinopathy",
-      "title": "APTOS — Retinal Grading Under Distribution Shift",
-      "category": "Medical Imaging Research",
-      "source_kind": "original",
-      "summary": "EfficientNet-B0 retinal grading research with shortcut-learning audits, examination-disjoint evaluation and external-cohort analysis.",
-      "evidence": "Historical internal benchmark QWK 0.9098. External referable AUC: 0.984 on IDRiD and 0.819 on Messidor-2. A separate examination-disjoint v2 audit reports adjudicated AUC 0.9435.",
-      "limitations": "Research benchmark only, not a medical device or diagnostic service. External calibration and grade transfer are limited; no prospective clinical utility or regulatory clearance is established.",
-      "repo_url": "https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy",
-      "demo_url": "https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/",
-      "models": [
-        "https://huggingface.co/senanurcetin/aptos-retinopathy-grader"
-      ],
-      "spaces": [
-        "https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral"
-      ],
-      "tags": [
-        "medical imaging research",
-        "EfficientNet",
-        "APTOS",
-        "external validation",
-        "ONNX"
-      ]
-    },
-    {
-      "id": "ot-sentinel",
-      "title": "OT-Sentinel",
-      "category": "OT Security & Industrial AI",
-      "source_kind": "original",
-      "summary": "Explainable anomaly triage for industrial telemetry: a statistical detector decides, while an LLM only explains the verdict.",
-      "evidence": "On the BATADAL 2017 test file, max absolute z-score PR-AUC is 0.427 versus approximately 0.195 by chance, with detectors evaluated under a common false-alarm budget.",
-      "limitations": "Public benchmark research, not a live OT network integration or certified industrial cybersecurity product. Temporal detectors did not beat the fixed max-z-score decision rule.",
-      "repo_url": "https://github.com/senanurcetin/ot-sentinel",
-      "demo_url": "https://senanur-cetin.vercel.app/projects/ot-sentinel",
-      "tags": [
-        "OT security",
-        "anomaly detection",
-        "BATADAL",
-        "time series",
-        "explainable AI"
-      ]
-    },
-    {
-      "id": "nexus-commerce-intelligence",
-      "title": "NEXUS Commerce Intelligence",
-      "category": "Analytics Engineering",
-      "source_kind": "original",
-      "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
-      "evidence": "Olist study rebuilds 99,441 source orders, including 89,860 delivered orders. Weighted month-1 repeat rate is 0.48%; top 10 of 30,015 products contribute 3.46% of item GMV.",
-      "limitations": "The seven-day forecast MAE (41.19) did not beat the seasonal-naive baseline (40.50). Synthetic marketing/finance analyses are kept separate from Olist public-data findings.",
-      "repo_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
-      "demo_url": "https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance",
-      "tags": [
-        "analytics engineering",
-        "dbt",
-        "BigQuery",
-        "Olist",
-        "Power BI",
-        "DuckDB"
+        "Python",
+        "JSONL",
+        "UTF-8",
+        "data validation",
+        "secure parsing",
+        "regression testing",
+        "PyPI"
       ]
     },
     {
@@ -185,40 +290,21 @@
       ]
     },
     {
-      "id": "Vision2DCS",
-      "title": "Vision2DCS",
-      "category": "Industrial Automation & Vision",
+      "id": "ot-sentinel",
+      "title": "OT-Sentinel",
+      "category": "OT Security & Industrial AI",
       "source_kind": "original",
-      "summary": "Human-reviewed P&ID interpretation into draft instrument tags, signal topology and early-stage HMI/DCS concept exports.",
-      "evidence": "Ten labelled synthetic P&IDs. Tesseract OCR baseline: precision 52.94%, recall 19.15% and tag F1 28.13%.",
-      "limitations": "Synthetic research drawings and human review are required. Exports are not vendor-certified DCS imports and are not validated on live plant drawings.",
-      "repo_url": "https://github.com/senanurcetin/Vision2DCS",
-      "demo_url": "https://vision2dcs-nexus-demo.vercel.app/",
+      "summary": "Explainable anomaly triage for industrial telemetry: a statistical detector decides, while an LLM only explains the verdict.",
+      "evidence": "On the BATADAL 2017 test file, max absolute z-score PR-AUC is 0.427 versus approximately 0.195 by chance, with detectors evaluated under a common false-alarm budget.",
+      "limitations": "Public benchmark research, not a live OT network integration or certified industrial cybersecurity product. Temporal detectors did not beat the fixed max-z-score decision rule.",
+      "repo_url": "https://github.com/senanurcetin/ot-sentinel",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/ot-sentinel",
       "tags": [
-        "P&ID",
-        "DCS",
-        "OCR",
-        "computer vision",
-        "industrial automation",
-        "human in the loop"
-      ]
-    },
-    {
-      "id": "ChemView",
-      "title": "ChemView — Chemical Mixing HMI",
-      "category": "Industrial Automation",
-      "source_kind": "original",
-      "summary": "Operator HMI and synthetic digital-twin demonstration for a chemical mixing vessel, including simulated interlocks and numerical checks.",
-      "evidence": "Six seeded synthetic experiments; four computed observables benchmarked against analytical reference solutions; one-second server-side simulation with stale-data warning after six seconds.",
-      "limitations": "Simulation only: no real PLC, Modbus hardware, process plant or certified safety function. Model checks establish consistency with the synthetic equations, not real-world accuracy.",
-      "repo_url": "https://github.com/senanurcetin/ChemView",
-      "demo_url": "https://senanur-cetin.vercel.app/projects/chemview",
-      "tags": [
-        "industrial HMI",
-        "digital twin",
-        "SCADA",
-        "interlocks",
-        "process simulation"
+        "OT security",
+        "anomaly detection",
+        "BATADAL",
+        "time series",
+        "explainable AI"
       ]
     },
     {
@@ -241,94 +327,47 @@
       ]
     },
     {
-      "id": "enveda-casmi26",
-      "title": "CASMI26 — Molecular Identification Research",
-      "category": "Scientific ML",
+      "id": "Vision2DCS",
+      "title": "Vision2DCS",
+      "category": "Industrial Automation & Vision",
       "source_kind": "original",
-      "summary": "MS/MS molecular candidate retrieval and ranking with LambdaRank and family-held-out evaluation.",
-      "evidence": "Fresh internal family-held-out MRR@25: C2 0.8388 and C3 0.0373. The purged-reference study reports expanded external C2/C3 MRR 0.4454/0.0466.",
-      "limitations": "Candidate coverage is the main bottleneck. Public examples overlap training; there is no new laboratory acquisition, independent lab replication or final private competition score.",
-      "repo_url": "https://github.com/senanurcetin/enveda-casmi26",
-      "demo_url": "https://github.com/senanurcetin/enveda-casmi26/tree/main/site",
+      "summary": "Human-reviewed P&ID interpretation into draft instrument tags, signal topology and early-stage HMI/DCS concept exports.",
+      "evidence": "Ten labelled synthetic P&IDs. Tesseract OCR baseline: precision 52.94%, recall 19.15% and tag F1 28.13%.",
+      "limitations": "Synthetic research drawings and human review are required. Exports are not vendor-certified DCS imports and are not validated on live plant drawings.",
+      "repo_url": "https://github.com/senanurcetin/Vision2DCS",
+      "demo_url": "https://vision2dcs-nexus-demo.vercel.app/",
       "tags": [
-        "mass spectrometry",
-        "cheminformatics",
-        "LambdaRank",
-        "molecular identification",
-        "research"
+        "P&ID",
+        "DCS",
+        "OCR",
+        "computer vision",
+        "industrial automation",
+        "human in the loop"
       ]
     },
     {
-      "id": "playground-s6e10",
-      "title": "Kaggle Playground S6E10 — Airline Satisfaction",
-      "category": "Kaggle & Tabular ML",
+      "id": "visual-qc-project",
+      "title": "Visual QC — Steel Defect Inspection",
+      "category": "Computer Vision",
       "source_kind": "original",
-      "summary": "Airline satisfaction competition work focused on adversarial validation, fold-safe feature engineering and out-of-fold stacking.",
-      "evidence": "Five-fold stack CV AUC 0.96139; public leaderboard snapshot 0.96097. Adversarial validation AUC was approximately 0.500.",
-      "limitations": "Competition ended 31 October 2026. Final/private leaderboard placement has not been independently verified; scores are historical snapshots.",
-      "repo_url": "https://github.com/senanurcetin/playground-s6e10",
+      "summary": "Steel-surface defect classification, uncertainty-based human review routing, grounded RAG and an operator-facing simulated HMI.",
+      "evidence": "NEU-CLS Random Forest: accuracy 0.939 and macro F1 0.939. Reviewing the top 20% highest-entropy samples captures about 82% of classifier errors. The RAG retriever reports 94.8% hit@4.",
+      "limitations": "The production line is simulated, not a live camera. The separate ResNet-18 benchmark is saturated on NEU-CLS and loses accuracy under blur, noise and resolution stress.",
+      "repo_url": "https://github.com/senanurcetin/visual-qc-project",
+      "demo_url": "https://visual-qc-project-pearl.vercel.app/",
+      "models": [
+        "https://huggingface.co/senanurcetin/neu-steel-defect-resnet18"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo"
+      ],
       "tags": [
-        "Kaggle",
-        "classification",
-        "adversarial validation",
-        "stacking",
-        "tabular ML"
-      ]
-    },
-    {
-      "id": "excel-csv-reporting-automation",
-      "title": "Excel/CSV Reporting Automation",
-      "category": "Data Quality & Reporting",
-      "source_kind": "original",
-      "summary": "Auditable Python workflow for validating inconsistent order exports, joining customer dimensions and generating a KPI pack.",
-      "evidence": "Bundled synthetic example: 200 source rows, 192 valid and 8 quarantined; USD 56,975.50 recognized revenue under explicitly stated demo rules.",
-      "limitations": "All sample data is synthetic. Repository code is all-rights-reserved; commercial or white-label reuse requires written agreement.",
-      "repo_url": "https://github.com/senanurcetin/excel-csv-reporting-automation",
-      "demo_url": "https://excel-csv-reporting-automation.vercel.app/",
-      "tags": [
-        "data quality",
-        "Excel",
-        "CSV",
-        "Python",
-        "KPI reporting",
-        "automation"
-      ]
-    },
-    {
-      "id": "nexus-devops-intelligence",
-      "title": "NEXUS DevOps Intelligence",
-      "category": "Developer Tools",
-      "source_kind": "original",
-      "summary": "Read-only GitHub API explorer for Actions runs, pull requests and exact-commit check evidence, plus a reusable Marketplace action.",
-      "evidence": "Bounded, source-linked workflow and PR samples with explicit partial/unknown states; the Marketplace action summarizes exact-SHA checks without requiring npm installation.",
-      "limitations": "Read-only by design. Samples are bounded and must not be interpreted as a repository-wide reliability rate or service-level agreement.",
-      "repo_url": "https://github.com/senanurcetin/nexus-devops-intelligence",
-      "demo_url": "https://github.com/marketplace/actions/nexus-commit-checks",
-      "tags": [
-        "DevOps",
-        "GitHub Actions",
-        "GitHub API",
-        "CI/CD",
-        "read-only audit"
-      ]
-    },
-    {
-      "id": "football-player-performance-analysis",
-      "title": "Football Player Performance Analytics",
-      "category": "Sports Analytics",
-      "source_kind": "collaborative-fork",
-      "summary": "Collaborative analytics-engineering and valuation research using BigQuery, dbt, Power BI and time-aware modeling; repository is an attributed fork.",
-      "evidence": "Transfermarkt value-change model: log-change R² 0.220, MAE €423,642 and WAPE 15.3%; a no-change baseline already scores 0.967 on next-value R².",
-      "limitations": "Collaborative fork, not presented as an entirely original repository. The high next-value R² is dominated by persistence; change prediction is the more informative metric.",
-      "repo_url": "https://github.com/senanurcetin/football-player-performance-analysis",
-      "model_url": "https://huggingface.co/senanurcetin/transfermarkt-value-change-lgbm",
-      "tags": [
-        "football analytics",
-        "Transfermarkt",
-        "BigQuery",
-        "dbt",
-        "Power BI",
-        "LightGBM"
+        "computer vision",
+        "steel defects",
+        "NEU-CLS",
+        "RAG",
+        "human review",
+        "quality control"
       ]
     }
   ],
