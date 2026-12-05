@@ -39,6 +39,8 @@ jobs:
           python-version: "3.11"
       - name: Validate portfolio manifest
         run: python scripts/build_hf_portfolio.py --validate-only
+      - name: Compile publisher scripts
+        run: python -m py_compile scripts/build_hf_portfolio.py scripts/sync_hf_portfolio.py
 
   publish:
     if: github.event_name != 'pull_request'
