@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "owner": {
+    "name": "Senanur Çetin",
+    "github": "https://github.com/senanurcetin",
+    "portfolio": "https://senanur-cetin.vercel.app/",
+    "huggingface": "https://huggingface.co/senanurcetin",
+    "kaggle": "https://www.kaggle.com/senanuretin",
+    "linkedin": "https://www.linkedin.com/in/senanur-cetin/"
+  },
+  "scope": {
+    "active_original_public_projects": 15,
+    "collaborative_fork_projects": 1,
+    "note": "The catalogue contains 15 active original public repositories and one separately attributed collaborative fork. Archived coursework, private repositories and upstream open-source forks are not presented as independent portfolio projects."
+  },
+  "projects": [
+    {
+      "id": "ieee-fraud-detection-analytics",
+      "title": "IEEE-CIS Fraud Risk Intelligence",
+      "category": "Risk & Data Science",
+      "source_kind": "original",
+      "summary": "End-to-end fraud-risk analytics: DuckDB, BigQuery, dbt, LightGBM and a FastAPI dashboard.",
+      "evidence": "Chronological validation: ROC-AUC 0.9134 and average precision 0.5354 on 590,540 transactions. The top 5% score band reached 40.13% precision and 58.32% fraud recall.",
+      "limitations": "Historical research snapshot, not live payment monitoring. The dashboard score is an uncalibrated ranking score, not a verified customer-specific fraud probability.",
+      "repo_url": "https://github.com/senanurcetin/ieee-fraud-detection-analytics",
+      "demo_url": "https://fraud-project-web.vercel.app/",
+      "tags": [
+        "fraud detection",
+        "LightGBM",
+        "BigQuery",
+        "dbt",
+        "FastAPI",
+        "time-aware validation"
+      ]
+    },
+    {
+      "id": "ms-capital-market-forecasting",
+      "title": "MS Capital Market Forecasting",
+      "category": "Financial ML",
+      "source_kind": "original",
+      "summary": "Short-horizon market-return research over 804.5M raw rows, with a BigQuery feature layer and LightGBM/XGBoost ensemble.",
+      "evidence": "292 engineered columns (264 distinct); historical walk-forward ensemble cosine +0.14088; untouched LightGBM holdout +0.15171; shipped public-leaderboard ensemble +0.129.",
+      "limitations": "The holdout was a lucky period and the shipped result was below the captured leaderboard median. Research only; not investment advice or a live trading system.",
+      "repo_url": "https://github.com/senanurcetin/ms-capital-market-forecasting",
+      "demo_url": "https://ms-capital-market-forecasting-mfy6rngulq4fpaovzrhntf.streamlit.app/",
+      "model_url": "https://huggingface.co/senanurcetin/ms-capital-market-forecasting",
+      "tags": [
+        "financial forecasting",
+        "LightGBM",
+        "XGBoost",
+        "walk-forward validation",
+        "BigQuery",
+        "MLflow"
+      ]
+    },
+    {
+      "id": "smart-factory-app",
+      "title": "NEXUS Smart Factory",
+      "category": "Industrial AI",
+      "source_kind": "original",
+      "summary": "Predictive-maintenance risk ranking on UCI AI4I, plus a separate NASA C-MAPSS remaining-useful-life regression study.",
+      "evidence": "AI4I holdout PR-AUC 0.9019 and ROC-AUC 0.9874; top 10% review queue captures 94.1% of holdout failures. NASA FD001 RUL RMSE 18.05 cycles versus 49.82 for the naive baseline.",
+      "limitations": "AI4I is a static synthetic benchmark. Dashboard telemetry is simulated; neither model is connected to a real plant, PLC or production asset fleet.",
+      "repo_url": "https://github.com/senanurcetin/smart-factory-app",
+      "demo_url": "https://smart-factory-app.onrender.com/",
+      "models": [
+        "https://huggingface.co/senanurcetin/ai4i-failure-hgb"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/senanurcetin/ai4i-failure-risk"
+      ],
+      "tags": [
+        "predictive maintenance",
+        "RUL",
+        "NASA C-MAPSS",
+        "AI4I",
+        "SHAP",
+        "industrial analytics"
+      ]
+    },
+    {
+      "id": "visual-qc-project",
+      "title": "Visual QC — Steel Defect Inspection",
+      "category": "Computer Vision",
+      "source_kind": "original",
+      "summary": "Steel-surface defect classification, uncertainty-based human review routing, grounded RAG and an operator-facing simulated HMI.",
+      "evidence": "NEU-CLS Random Forest: accuracy 0.939 and macro F1 0.939. Reviewing the top 20% highest-entropy samples captures about 82% of classifier errors. The RAG retriever reports 94.8% hit@4.",
+      "limitations": "The production line is simulated, not a live camera. The separate ResNet-18 benchmark is saturated on NEU-CLS and loses accuracy under blur, noise and resolution stress.",
+      "repo_url": "https://github.com/senanurcetin/visual-qc-project",
+      "demo_url": "https://visual-qc-project-pearl.vercel.app/",
+      "models": [
+        "https://huggingface.co/senanurcetin/neu-steel-defect-resnet18"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo"
+      ],
+      "tags": [
+        "computer vision",
+        "steel defects",
+        "NEU-CLS",
+        "RAG",
+        "human review",
+        "quality control"
+      ]
+    },
+    {
+      "id": "APTOS-2019-diabetic-retinopathy",
+      "title": "APTOS — Retinal Grading Under Distribution Shift",
+      "category": "Medical Imaging Research",
+      "source_kind": "original",
+      "summary": "EfficientNet-B0 retinal grading research with shortcut-learning audits, examination-disjoint evaluation and external-cohort analysis.",
+      "evidence": "Historical internal benchmark QWK 0.9098. External referable AUC: 0.984 on IDRiD and 0.819 on Messidor-2. A separate examination-disjoint v2 audit reports adjudicated AUC 0.9435.",
+      "limitations": "Research benchmark only, not a medical device or diagnostic service. External calibration and grade transfer are limited; no prospective clinical utility or regulatory clearance is established.",
+      "repo_url": "https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy",
+      "demo_url": "https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/",
+      "models": [
+        "https://huggingface.co/senanurcetin/aptos-retinopathy-grader"
+      ],
+      "spaces": [
+        "https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral"
+      ],
+      "tags": [
+        "medical imaging research",
+        "EfficientNet",
+        "APTOS",
+        "external validation",
+        "ONNX"
+      ]
+    },
+    {
+      "id": "ot-sentinel",
+      "title": "OT-Sentinel",
+      "category": "OT Security & Industrial AI",
+      "source_kind": "original",
+      "summary": "Explainable anomaly triage for industrial telemetry: a statistical detector decides, while an LLM only explains the verdict.",
+      "evidence": "On the BATADAL 2017 test file, max absolute z-score PR-AUC is 0.427 versus approximately 0.195 by chance, with detectors evaluated under a common false-alarm budget.",
+      "limitations": "Public benchmark research, not a live OT network integration or certified industrial cybersecurity product. Temporal detectors did not beat the fixed max-z-score decision rule.",
+      "repo_url": "https://github.com/senanurcetin/ot-sentinel",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/ot-sentinel",
+      "tags": [
+        "OT security",
+        "anomaly detection",
+        "BATADAL",
+        "time series",
+        "explainable AI"
+      ]
+    },
+    {
+      "id": "nexus-commerce-intelligence",
+      "title": "NEXUS Commerce Intelligence",
+      "category": "Analytics Engineering",
+      "source_kind": "original",
+      "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
+      "evidence": "Olist study rebuilds 99,441 source orders, including 89,860 delivered orders. Weighted month-1 repeat rate is 0.48%; top 10 of 30,015 products contribute 3.46% of item GMV.",
+      "limitations": "The seven-day forecast MAE (41.19) did not beat the seasonal-naive baseline (40.50). Synthetic marketing/finance analyses are kept separate from Olist public-data findings.",
+      "repo_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance",
+      "tags": [
+        "analytics engineering",
+        "dbt",
+        "BigQuery",
+        "Olist",
+        "Power BI",
+        "DuckDB"
+      ]
+    },
+    {
+      "id": "Ops-Copilot",
+      "title": "Ops-Copilot",
+      "category": "Industrial AI & RAG",
+      "source_kind": "original",
+      "summary": "Document-grounded industrial troubleshooting assistant, a separate SECOM yield-risk study and a read-only GitHub Actions auditor.",
+      "evidence": "SECOM chronological holdout: ROC-AUC 0.7659 and PR-AUC 0.1745 versus a 0.0541 naive PR baseline; top 10% review captures 29.4% of failures (2.89× lift).",
+      "limitations": "The assistant is not a safety authority or certified operator system. The SECOM model is offline research, not a deployed live factory model.",
+      "repo_url": "https://github.com/senanurcetin/Ops-Copilot",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/ops-copilot",
+      "tags": [
+        "industrial RAG",
+        "Gemini",
+        "Genkit",
+        "SECOM",
+        "LLM",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": "Vision2DCS",
+      "title": "Vision2DCS",
+      "category": "Industrial Automation & Vision",
+      "source_kind": "original",
+      "summary": "Human-reviewed P&ID interpretation into draft instrument tags, signal topology and early-stage HMI/DCS concept exports.",
+      "evidence": "Ten labelled synthetic P&IDs. Tesseract OCR baseline: precision 52.94%, recall 19.15% and tag F1 28.13%.",
+      "limitations": "Synthetic research drawings and human review are required. Exports are not vendor-certified DCS imports and are not validated on live plant drawings.",
+      "repo_url": "https://github.com/senanurcetin/Vision2DCS",
+      "demo_url": "https://vision2dcs-nexus-demo.vercel.app/",
+      "tags": [
+        "P&ID",
+        "DCS",
+        "OCR",
+        "computer vision",
+        "industrial automation",
+        "human in the loop"
+      ]
+    },
+    {
+      "id": "ChemView",
+      "title": "ChemView — Chemical Mixing HMI",
+      "category": "Industrial Automation",
+      "source_kind": "original",
+      "summary": "Operator HMI and synthetic digital-twin demonstration for a chemical mixing vessel, including simulated interlocks and numerical checks.",
+      "evidence": "Six seeded synthetic experiments; four computed observables benchmarked against analytical reference solutions; one-second server-side simulation with stale-data warning after six seconds.",
+      "limitations": "Simulation only: no real PLC, Modbus hardware, process plant or certified safety function. Model checks establish consistency with the synthetic equations, not real-world accuracy.",
+      "repo_url": "https://github.com/senanurcetin/ChemView",
+      "demo_url": "https://senanur-cetin.vercel.app/projects/chemview",
+      "tags": [
+        "industrial HMI",
+        "digital twin",
+        "SCADA",
+        "interlocks",
+        "process simulation"
+      ]
+    },
+    {
+      "id": "PlantLog-MERN",
+      "title": "PlantLog — Industrial Asset & Maintenance Demonstrator",
+      "category": "Industrial Software",
+      "source_kind": "original",
+      "summary": "React/TypeScript and Express/MongoDB equipment register and maintenance log with a read-only guest demo.",
+      "evidence": "Six analysis labs cover controlled comparisons, source-quality summaries, UTC boundary cases, evidence matrices and document review.",
+      "limitations": "Public demo uses fictional fixtures and is read-only. It is not a certified CMMS/EAM, does not connect to real assets and does not invent MTTR, MTBF or downtime metrics.",
+      "repo_url": "https://github.com/senanurcetin/PlantLog-MERN",
+      "demo_url": "https://plantlog-nexus-demo.vercel.app/demo",
+      "tags": [
+        "asset management",
+        "maintenance",
+        "MERN",
+        "React",
+        "MongoDB",
+        "industrial software"
+      ]
+    },
+    {
+      "id": "enveda-casmi26",
+      "title": "CASMI26 — Molecular Identification Research",
+      "category": "Scientific ML",
+      "source_kind": "original",
+      "summary": "MS/MS molecular candidate retrieval and ranking with LambdaRank and family-held-out evaluation.",
+      "evidence": "Fresh internal family-held-out MRR@25: C2 0.8388 and C3 0.0373. The purged-reference study reports expanded external C2/C3 MRR 0.4454/0.0466.",
+      "limitations": "Candidate coverage is the main bottleneck. Public examples overlap training; there is no new laboratory acquisition, independent lab replication or final private competition score.",
+      "repo_url": "https://github.com/senanurcetin/enveda-casmi26",
+      "demo_url": "https://github.com/senanurcetin/enveda-casmi26/tree/main/site",
+      "tags": [
+        "mass spectrometry",
+        "cheminformatics",
+        "LambdaRank",
+        "molecular identification",
+        "research"
+      ]
+    },
+    {
+      "id": "playground-s6e10",
+      "title": "Kaggle Playground S6E10 — Airline Satisfaction",
+      "category": "Kaggle & Tabular ML",
+      "source_kind": "original",
+      "summary": "Airline satisfaction competition work focused on adversarial validation, fold-safe feature engineering and out-of-fold stacking.",
+      "evidence": "Five-fold stack CV AUC 0.96139; public leaderboard snapshot 0.96097. Adversarial validation AUC was approximately 0.500.",
+      "limitations": "Competition ended 31 October 2026. Final/private leaderboard placement has not been independently verified; scores are historical snapshots.",
+      "repo_url": "https://github.com/senanurcetin/playground-s6e10",
+      "tags": [
+        "Kaggle",
+        "classification",
+        "adversarial validation",
+        "stacking",
+        "tabular ML"
+      ]
+    },
+    {
+      "id": "excel-csv-reporting-automation",
+      "title": "Excel/CSV Reporting Automation",
+      "category": "Data Quality & Reporting",
+      "source_kind": "original",
+      "summary": "Auditable Python workflow for validating inconsistent order exports, joining customer dimensions and generating a KPI pack.",
+      "evidence": "Bundled synthetic example: 200 source rows, 192 valid and 8 quarantined; USD 56,975.50 recognized revenue under explicitly stated demo rules.",
+      "limitations": "All sample data is synthetic. Repository code is all-rights-reserved; commercial or white-label reuse requires written agreement.",
+      "repo_url": "https://github.com/senanurcetin/excel-csv-reporting-automation",
+      "demo_url": "https://excel-csv-reporting-automation.vercel.app/",
+      "tags": [
+        "data quality",
+        "Excel",
+        "CSV",
+        "Python",
+        "KPI reporting",
+        "automation"
+      ]
+    },
+    {
+      "id": "nexus-devops-intelligence",
+      "title": "NEXUS DevOps Intelligence",
+      "category": "Developer Tools",
+      "source_kind": "original",
+      "summary": "Read-only GitHub API explorer for Actions runs, pull requests and exact-commit check evidence, plus a reusable Marketplace action.",
+      "evidence": "Bounded, source-linked workflow and PR samples with explicit partial/unknown states; the Marketplace action summarizes exact-SHA checks without requiring npm installation.",
+      "limitations": "Read-only by design. Samples are bounded and must not be interpreted as a repository-wide reliability rate or service-level agreement.",
+      "repo_url": "https://github.com/senanurcetin/nexus-devops-intelligence",
+      "demo_url": "https://github.com/marketplace/actions/nexus-commit-checks",
+      "tags": [
+        "DevOps",
+        "GitHub Actions",
+        "GitHub API",
+        "CI/CD",
+        "read-only audit"
+      ]
+    },
+    {
+      "id": "football-player-performance-analysis",
+      "title": "Football Player Performance Analytics",
+      "category": "Sports Analytics",
+      "source_kind": "collaborative-fork",
+      "summary": "Collaborative analytics-engineering and valuation research using BigQuery, dbt, Power BI and time-aware modeling; repository is an attributed fork.",
+      "evidence": "Transfermarkt value-change model: log-change R² 0.220, MAE €423,642 and WAPE 15.3%; a no-change baseline already scores 0.967 on next-value R².",
+      "limitations": "Collaborative fork, not presented as an entirely original repository. The high next-value R² is dominated by persistence; change prediction is the more informative metric.",
+      "repo_url": "https://github.com/senanurcetin/football-player-performance-analysis",
+      "model_url": "https://huggingface.co/senanurcetin/transfermarkt-value-change-lgbm",
+      "tags": [
+        "football analytics",
+        "Transfermarkt",
+        "BigQuery",
+        "dbt",
+        "Power BI",
+        "LightGBM"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "ms-capital-market-forecasting",
+      "title": "MS Capital Market Forecasting",
+      "task": "Tabular regression",
+      "library": "Joblib / LightGBM / XGBoost",
+      "note": "V4 ensemble and research evidence; not for trading or investment decisions.",
+      "url": "https://huggingface.co/senanurcetin/ms-capital-market-forecasting",
+      "source_repo": "https://github.com/senanurcetin/ms-capital-market-forecasting"
+    },
+    {
+      "id": "ai4i-failure-hgb",
+      "title": "AI4I Failure HGB",
+      "task": "Tabular classification",
+      "library": "ONNX",
+      "note": "AI4I 2020 benchmark; synthetic milling records, not a calibrated real-plant failure probability.",
+      "url": "https://huggingface.co/senanurcetin/ai4i-failure-hgb",
+      "source_repo": "https://github.com/senanurcetin/smart-factory-app",
+      "space_url": "https://huggingface.co/spaces/senanurcetin/ai4i-failure-risk"
+    },
+    {
+      "id": "aptos-retinopathy-grader",
+      "title": "APTOS Retinopathy Grader",
+      "task": "Image classification",
+      "library": "ONNX",
+      "note": "Research benchmark only; not a medical device or diagnostic service.",
+      "url": "https://huggingface.co/senanurcetin/aptos-retinopathy-grader",
+      "source_repo": "https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy",
+      "space_url": "https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral"
+    },
+    {
+      "id": "neu-steel-defect-resnet18",
+      "title": "NEU Steel Defect ResNet-18",
+      "task": "Image classification",
+      "library": "ONNX",
+      "note": "NEU-CLS is a saturated benchmark; accuracy drops under blur, noise and resolution stress.",
+      "url": "https://huggingface.co/senanurcetin/neu-steel-defect-resnet18",
+      "source_repo": "https://github.com/senanurcetin/visual-qc-project",
+      "space_url": "https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo"
+    },
+    {
+      "id": "transfermarkt-value-change-lgbm",
+      "title": "Transfermarkt Value-Change LightGBM",
+      "task": "Tabular regression",
+      "library": "LightGBM",
+      "note": "Collaborative sports-analytics fork; value-change R² is more informative than next-value persistence R².",
+      "url": "https://huggingface.co/senanurcetin/transfermarkt-value-change-lgbm",
+      "source_repo": "https://github.com/senanurcetin/football-player-performance-analysis"
+    },
+    {
+      "id": "fraud-risk-intelligence-lightgbm",
+      "title": "Fraud Risk Intelligence LightGBM",
+      "task": "Tabular classification",
+      "library": "LightGBM",
+      "note": "Time-split IEEE-CIS fraud research; historical ranking evidence, not a live payment decision system.",
+      "url": "https://huggingface.co/senanurcetin/fraud-risk-intelligence-lightgbm",
+      "source_repo": "https://github.com/senanurcetin/ieee-fraud-detection-analytics"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "ai4i-failure-risk",
+      "title": "Machine Failure Risk",
+      "note": "Browser demo using synthetic AI4I milling records.",
+      "status": "Running at last public check",
+      "url": "https://huggingface.co/spaces/senanurcetin/ai4i-failure-risk",
+      "source_repo": "https://github.com/senanurcetin/smart-factory-app"
+    },
+    {
+      "id": "neu-steel-defect-demo",
+      "title": "Steel Defect Classifier",
+      "note": "Six-class NEU-CLS steel inspection demo; keep the benchmark saturation caveat visible.",
+      "status": "Running at last public check",
+      "url": "https://huggingface.co/spaces/senanurcetin/neu-steel-defect-demo",
+      "source_repo": "https://github.com/senanurcetin/visual-qc-project"
+    },
+    {
+      "id": "aptos-retinopathy-referral",
+      "title": "APTOS Retinopathy Referral",
+      "note": "On-device browser referral benchmark; not for clinical use.",
+      "status": "Running at last public check",
+      "url": "https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral",
+      "source_repo": "https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy"
+    },
+    {
+      "id": "gs-quant-risk",
+      "title": "GS Quant Risk",
+      "note": "Existing VaR and expected-shortfall research demo. Its GitHub source repository is archived; review source-to-Space parity before promoting it as a current project.",
+      "status": "Running at last public check; source repo archived",
+      "url": "https://huggingface.co/spaces/senanurcetin/gs-quant-risk",
+      "source_repo": "https://github.com/senanurcetin/gs-quant"
+    }
+  ],
+  "collection_url": "https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation",
+  "notes": [
+    "All reported metrics are tied to their stated dataset, split and experiment; they are not directly comparable across projects.",
+    "Portfolio demos are research or demonstration systems unless a repository explicitly documents a production deployment.",
+    "No dataset source files, private data, credentials or model weights are copied into this portfolio Space."
+  ]
+}
