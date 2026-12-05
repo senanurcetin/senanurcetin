@@ -32,7 +32,7 @@ No existing model weights were changed during this audit. Existing cards contain
 | [APTOS Retinopathy Referral](https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral) | APTOS | Existing browser demo; research only, not for clinical use. |
 | [GS Quant Risk](https://huggingface.co/spaces/senanurcetin/gs-quant-risk) | [Archived GitHub source](https://github.com/senanurcetin/gs-quant) | Space was publicly observed as running, but its source repository is archived. Do not label it a current active GitHub project without a source-parity review. |
 
-The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) contains six selected items, not the full current catalogue. The new portfolio Space indexes all six model repositories and all four Spaces without duplicating them.
+The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) contains six selected items, not the full current catalogue. The publication workflow now idempotently adds all six model repositories, all four existing Spaces and the new portfolio Space to that collection. It never removes existing collection items.
 
 ## Missing publication candidate
 
@@ -50,7 +50,7 @@ Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/s
 - Displays project evidence and limitations together.
 - Does not copy raw datasets, private content, credentials or model weights.
 - GitHub is the source of truth for the curated manifest.
-- The workflow uploads only `README.md`, `index.html` and generated `portfolio.json`. It does not delete remote files.
+- The workflow uploads only `README.md`, `index.html` and generated `portfolio.json`. It does not delete remote files. It also adds the known model and Space IDs to the existing collection with duplicate-safe `exists_ok=True` calls.
 - Pull requests validate the manifest but do not publish. Publication runs only on `main` or a manual workflow dispatch.
 
 ## Required user action
@@ -59,7 +59,7 @@ The currently connected Hugging Face OAuth credential has `read-repos` and `jobs
 
 After reviewing and merging the pull request:
 
-1. Create a Hugging Face access token with repository write permission. Prefer the narrowest permission that allows creating the target Space and updating only the intended repositories.
+1. Create a Hugging Face access token with write permission for creating the target Space and editing your collection. Prefer the narrowest permission that permits those two actions.
 2. In the GitHub profile repository, open **Settings → Secrets and variables → Actions**.
 3. Add a repository secret named `HF_TOKEN`.
 4. Open **Actions → Hugging Face Portfolio Sync → Run workflow**.
