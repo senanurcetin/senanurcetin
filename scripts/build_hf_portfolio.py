@@ -25,6 +25,7 @@ DEMO_HOSTS = {
     "vision2dcs-nexus-demo.vercel.app",
     "plantlog-nexus-demo.vercel.app",
     "excel-csv-reporting-automation.vercel.app",
+    "pypi.org",
 }
 
 
