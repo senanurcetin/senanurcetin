@@ -34,6 +34,17 @@ Two active original repositories were missing from the first catalogue and have 
 
 No existing model weights were changed during this audit. Existing cards contain task-specific input contracts, benchmark context and limitations; replacing them with generic repository READMEs would remove useful model-level evidence.
 
+A read-only download of all six model-card README files confirmed that the existing cards already preserve the distinctions needed for responsible reuse:
+
+- **MS Capital:** distinguishes the served LightGBM v3 from the higher-scoring ensemble and states that neither is evaluated as a trading strategy.
+- **AI4I:** documents the 9-feature ONNX input contract, ONNX/scikit-learn parity, class imbalance and the unpredictable random-failure subtype.
+- **APTOS:** states the medical-device boundary, external-dataset transfer limitations and separates later research arms from the published five-fold artifact.
+- **NEU-CLS:** distinguishes benchmark accuracy from operational generalization and documents the stress-test context.
+- **Transfermarkt:** evaluates value change against the persistence baseline rather than treating high next-value R² as forecasting skill.
+- **IEEE-CIS fraud:** documents the time-based holdout, registry model version and offline-ranking limitations.
+
+These model cards were therefore retained rather than replaced with generic GitHub README copies. The planned collection sync is additive and does not alter model weights or model-card contents.
+
 ## Existing Spaces — retain and index
 
 | Space | Source | Audit decision |
