@@ -37,6 +37,9 @@ def main() -> int:
         raise SystemExit("Missing Space files: " + ", ".join(missing))
 
     api = HfApi(token=token)
+    identity = api.whoami()
+    if identity.get("name") != "senanurcetin":
+        raise SystemExit("HF_TOKEN is not authenticated as senanurcetin; refusing to publish.")
     api.create_repo(
         repo_id=SPACE_ID,
         repo_type="space",
@@ -74,6 +77,11 @@ def main() -> int:
         raise SystemExit("Collection verification failed; missing: " + ", ".join(missing_items))
 
     info = api.repo_info(repo_id=SPACE_ID, repo_type="space")
+    if bool(getattr(info, "private", False)):
+        raise SystemExit("Portfolio Space exists but is private; refusing to report a public publication.")
+    sdk = getattr(info, "sdk", None)
+    if sdk not in (None, "static"):
+        raise SystemExit(f"Portfolio Space SDK is {sdk!r}, expected static.")
     revision = getattr(info, "sha", None) or getattr(commit, "oid", None) or "uploaded"
     print(f"Verified {SPACE_ID} at revision {revision}; files: {', '.join(ALLOW)}")
     print(f"Verified collection {COLLECTION_SLUG}; indexed {len(COLLECTION_ITEMS)} model/Space items.")
