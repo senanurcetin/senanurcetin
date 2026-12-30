@@ -120,7 +120,7 @@ Standings are public-leaderboard positions on 2026-10-08; final ranks come from 
 
 - nexus-agent (private repository): local-first personal AI agent with pooled free-tier LLM routing, Notion as database, queue-first automations, and an evaluation harness
 - VocabMaster (private repository): English vocabulary app with adaptive practice and word lists (beta) · [Live](https://vocab-master-olive.vercel.app)
-- nexus-web-v2 (private repository): source of the [portfolio site](https://senanur-cetin.vercel.app/)
+- nexusena-web-v2 (private repository): source of the [portfolio site](https://senanur-cetin.vercel.app/)
 
 ## Supporting and archive proof
 

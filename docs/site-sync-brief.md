@@ -6,7 +6,7 @@ Use this file when the website content is updated. The goal is to keep the websi
 
 - Primary source: `docs/portfolio-manifest.json`
 - Supporting source: `README.md`
-- Site source of truth for case studies: `src/data/projects.js` and `src/data/profile.js` in `senanurcetin/nexus-web-v2`
+- Site source of truth for case studies: `src/data/projects.js` and `src/data/profile.js` in `senanurcetin/nexusena-web-v2`
 
 ## Hero positioning
 

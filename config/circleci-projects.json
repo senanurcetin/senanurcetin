@@ -7,7 +7,7 @@
       ]
     },
     {
-      "repo": "senanurcetin/nexus-web-v2",
+      "repo": "senanurcetin/nexusena-web-v2",
       "contexts": [
         "ci/circleci: full-portfolio-check"
       ]
