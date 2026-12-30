@@ -54,7 +54,7 @@ These model cards were therefore retained rather than replaced with generic GitH
 | [APTOS Retinopathy Referral](https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral) | APTOS | Existing browser demo; research only, not for clinical use. |
 | [GS Quant Risk](https://huggingface.co/spaces/senanurcetin/gs-quant-risk) | [Archived GitHub source](https://github.com/senanurcetin/gs-quant) | Space was publicly observed as running, but its source repository is archived. Do not label it a current active GitHub project without a source-parity review. |
 
-The account's existing [NEXUS Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) currently contains six items: four models and two Spaces. It is missing the APTOS and Transfermarkt model repositories plus the APTOS and GS Quant Spaces. The publication workflow adds those four missing items and the new portfolio Space with duplicate-safe `exists_ok=True` calls. It never removes existing collection items.
+The account's existing [NEXUSENA Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) currently contains six items: four models and two Spaces. It is missing the APTOS and Transfermarkt model repositories plus the APTOS and GS Quant Spaces. The publication workflow adds those four missing items and the new portfolio Space with duplicate-safe `exists_ok=True` calls. It never removes existing collection items.
 
 ## Missing publication candidate
 
@@ -75,15 +75,15 @@ Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/s
 - The workflow uploads only `README.md`, `index.html` and generated `portfolio.json`. It does not delete remote files. It also adds the known model and Space IDs to the existing collection with duplicate-safe `exists_ok=True` calls.
 - Pull requests validate the manifest but do not publish. Publication runs only on `main` or a manual workflow dispatch.
 
-## Local NEXUS credential and execution audit
+## Local NEXUSENA credential and execution audit
 
-The local NEXUS services were already running on loopback ports 8765 (console), 8766 (voice), 8787 (bridge), 5173 (face/UI) and 3000 (DevOps). They were reused without restart.
+The local NEXUSENA services were already running on loopback ports 8765 (console), 8766 (voice), 8787 (bridge), 5173 (face/UI) and 3000 (DevOps). They were reused without restart.
 
 The local Hugging Face cache contains the `oauth-senanurcetin` login. The connected Hugging Face OAuth account is `senanurcetin`; its current scopes are `jobs`, `openid`, `profile`, `read-mcp` and `read-repos`. It has no `write-repos` or `write-collections` scope. A read-only query for the target portfolio Space returned HTTP 404. A separate read-only Hub API inventory confirmed exactly six public model repositories and four public Spaces; the existing collection contains six items (four models and two Spaces).
 
-The local NEXUS-JARVIS source does contain a `HuggingFaceReader`, but it exposes only `repo_status()` and performs a GET request. The connector request allowlist for `huggingface.read_status` permits only GET on model, dataset and Space metadata endpoints. The capability matrix mentions `publish_dataset`, but no implementation of that capability is wired in the current connector factory; there is no local model/Space/collection publishing client. The read-closure policy explicitly describes `huggingface.read_status` as read-only, with no write or inference scope.
+The local NEXUSENA-JARVIS source does contain a `HuggingFaceReader`, but it exposes only `repo_status()` and performs a GET request. The connector request allowlist for `huggingface.read_status` permits only GET on model, dataset and Space metadata endpoints. The capability matrix mentions `publish_dataset`, but no implementation of that capability is wired in the current connector factory; there is no local model/Space/collection publishing client. The read-closure policy explicitly describes `huggingface.read_status` as read-only, with no write or inference scope.
 
-The owner-level encrypted NEXUS keystore at `%LOCALAPPDATA%\\NEXUS\\keystore` contains ten encrypted entries. A names-only hash comparison found `NEXUS_GITHUB_TOKEN` and `NEXUS_CONSOLE_SERVICE_TOKEN`, but no known Hugging Face token aliases (`HF_TOKEN`, `HUGGINGFACEHUB_API_TOKEN`, `NEXUS_HUGGINGFACE_TOKEN`, `huggingface@nexus-agent`, and related names). Secret values were not decrypted or displayed. The separate NEXUS-Jarvis private cloud vault contains Neon and Supabase management credentials, not a Hugging Face write credential. A targeted scan of the owner and machine environment-variable names and Windows Credential Manager target names found no additional HF token.
+The owner-level encrypted NEXUSENA keystore at `%LOCALAPPDATA%\\NEXUSENA\\keystore` contains ten encrypted entries. A names-only hash comparison found `NEXUS_GITHUB_TOKEN` and `NEXUS_CONSOLE_SERVICE_TOKEN`, but no known Hugging Face token aliases (`HF_TOKEN`, `HUGGINGFACEHUB_API_TOKEN`, `NEXUS_HUGGINGFACE_TOKEN`, `huggingface@nexus-agent`, and related names). Secret values were not decrypted or displayed. The separate NEXUSENA-Jarvis private cloud vault contains Neon and Supabase management credentials, not a Hugging Face write credential. A targeted scan of the owner and machine environment-variable names and Windows Credential Manager target names found no additional HF token.
 
 The local GitHubDev configuration allowlists only `senanurcetin/claude-code-workflows`, `senanurcetin/ChemView` and `senanurcetin/PlantLog-MERN`. Its signed policy expired on 2026-11-19 and does not authorize `senanurcetin/senanurcetin`. The current GitHub connector was used for the portfolio branch and PR instead; no local policy was bypassed.
 
@@ -91,7 +91,7 @@ The refreshed GitHub search returned 125 repositories across two pages, includin
 
 ## Required user action
 
-The available local Hugging Face credential is OAuth/read-only, not a repository-write token. Therefore the new Space and collection cannot yet be published from the local NEXUS credential.
+The available local Hugging Face credential is OAuth/read-only, not a repository-write token. Therefore the new Space and collection cannot yet be published from the local NEXUSENA credential.
 
 After reviewing and merging the pull request:
 

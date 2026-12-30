@@ -52,7 +52,7 @@ def main() -> int:
         repo_type="space",
         folder_path=str(folder),
         allow_patterns=ALLOW,
-        commit_message="Sync NEXUS portfolio from GitHub",
+        commit_message="Sync NEXUSENA portfolio from GitHub",
     )
     remote_files = set(api.list_repo_files(repo_id=SPACE_ID, repo_type="space"))
     missing_remote = sorted(set(ALLOW) - remote_files)

@@ -11,14 +11,14 @@ Each of the 16 public non-fork repositories was inspected for a default-branch r
 | Public non-fork repository | Relative README links checked | Missing file / directory targets | Review classification |
 | --- | ---: | ---: | --- |
 | [GitHub profile](https://github.com/senanurcetin/senanurcetin) | 11 | 0 | Portfolio publication and cross-project navigation |
-| [NEXUS DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence) | 60 | 0 | Read-only developer-tool MVP; release gates not equivalent to production |
+| [NEXUSENA DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence) | 60 | 0 | Read-only developer-tool MVP; release gates not equivalent to production |
 | [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot) | 18 | 0 | Industrial RAG, SECOM and separate GitHub API auditor |
 | [Vision2DCS](https://github.com/senanurcetin/Vision2DCS) | 21 | 0 | Synthetic, human-reviewed P&ID research demo |
 | [Excel/CSV Reporting](https://github.com/senanurcetin/excel-csv-reporting-automation) | 8 | 0 | Synthetic data pilot, documented security and contribution boundaries |
 | [Visual QC](https://github.com/senanurcetin/visual-qc-project) | 30 | 0 | NEU-CLS image classification and separate retrieval evaluation |
 | [MS Capital Forecasting](https://github.com/senanurcetin/ms-capital-market-forecasting) | 34 | 0 | Time-series research; optimistic historical blend and lower leaderboard disclosed |
 | [OT-Sentinel](https://github.com/senanurcetin/ot-sentinel) | 38 | 0 | BATADAL detector benchmark; synthetic live demo |
-| [NEXUS Commerce](https://github.com/senanurcetin/nexus-commerce-intelligence) | 39 | 0 | Source-separated dbt, KPI/BI and historical Olist work |
+| [NEXUSENA Commerce](https://github.com/senanurcetin/nexus-commerce-intelligence) | 39 | 0 | Source-separated dbt, KPI/BI and historical Olist work |
 | [Smart Factory](https://github.com/senanurcetin/smart-factory-app) | 48 | 0 | AI4I and C-MAPSS separate experiments; no plant deployment |
 | [CASMI26 Research](https://github.com/senanurcetin/enveda-casmi26) | 25 | 0 | MS/MS retrieval and ranking, independent family-holdout with weak C3 transfer |
 | [PlantLog](https://github.com/senanurcetin/PlantLog-MERN) | 20 | 0 | Read-only synthetic guest demo; backend limited to local use |

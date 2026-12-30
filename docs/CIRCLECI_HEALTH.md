@@ -16,7 +16,7 @@ python -m unittest discover -s tests -p 'test_circleci_health.py' -v
 ```
 
 The reporter uses read-only GitHub REST endpoints. For private VocabMaster and
-NEXUS Web v2, set `GITHUB_TOKEN` in the local environment using
+NEXUSENA Web v2, set `GITHUB_TOKEN` in the local environment using
 a token with **read-only repository access**. Do not paste credentials into an
 issue, CI log, screenshot, or this repository. Projects that cannot be read
 are shown as `UNAVAILABLE`; no successful check is invented.

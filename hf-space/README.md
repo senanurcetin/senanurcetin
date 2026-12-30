@@ -1,5 +1,5 @@
 ---
-title: NEXUS Project Portfolio
+title: NEXUSENA Project Portfolio
 emoji: "🧭"
 colorFrom: blue
 colorTo: indigo
@@ -7,7 +7,7 @@ sdk: static
 pinned: false
 ---
 
-# NEXUS Project Portfolio
+# NEXUSENA Project Portfolio
 
 An evidence-first index of Senanur Çetin's current public data science, AI engineering, analytics engineering and industrial automation projects.
 

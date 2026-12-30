@@ -84,7 +84,7 @@ BRIEFS = {
         ("P&ID", "Synthetic", "Human review"),
     ),
     "nexus-commerce-intelligence": (
-        "NEXUS Commerce\nIntelligence", "Historical commerce analytics",
+        "NEXUSENA Commerce\nIntelligence", "Historical commerce analytics",
         ("dbt", "Power BI", "Cohorts"),
     ),
 }

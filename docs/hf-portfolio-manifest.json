@@ -190,7 +190,7 @@
     },
     {
       "id": "nexus-commerce-intelligence",
-      "title": "NEXUS Commerce Intelligence",
+      "title": "NEXUSENA Commerce Intelligence",
       "category": "Analytics Engineering",
       "source_kind": "original",
       "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
@@ -209,7 +209,7 @@
     },
     {
       "id": "nexus-devops-intelligence",
-      "title": "NEXUS DevOps Intelligence",
+      "title": "NEXUSENA DevOps Intelligence",
       "category": "Developer Tools",
       "source_kind": "original",
       "summary": "Read-only GitHub API explorer for Actions runs, pull requests and exact-commit check evidence, plus a reusable Marketplace action.",
@@ -227,7 +227,7 @@
     },
     {
       "id": "smart-factory-app",
-      "title": "NEXUS Smart Factory",
+      "title": "NEXUSENA Smart Factory",
       "category": "Industrial AI",
       "source_kind": "original",
       "summary": "Predictive-maintenance risk ranking on UCI AI4I, plus a separate NASA C-MAPSS remaining-useful-life regression study.",

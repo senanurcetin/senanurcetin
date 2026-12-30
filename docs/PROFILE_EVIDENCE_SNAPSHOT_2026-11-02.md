@@ -33,7 +33,7 @@ The first two visuals are genuine application screenshots; the APTOS panel is a 
 | [![Fraud risk dashboard interface](https://raw.githubusercontent.com/senanurcetin/ieee-fraud-detection-analytics/main/docs/assets/web_dashboard_executive_overview.png)](https://github.com/senanurcetin/ieee-fraud-detection-analytics) | [![Predictive maintenance dashboard interface](https://raw.githubusercontent.com/senanurcetin/smart-factory-app/main/docs/assets/smart-factory-dashboard.png)](https://github.com/senanurcetin/smart-factory-app) | [![APTOS retinal image preprocessing research figure](https://raw.githubusercontent.com/senanurcetin/APTOS-2019-diabetic-retinopathy/main/reports/figures/05_pipeline_stages.png)](https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy) |
 | Fraud modeling + governed BI | Failure-risk analytics + production telemetry simulation | Retinal preprocessing research figure (not a clinical demo) |
 
-## Featured team project — NEXUS Football Intelligence
+## Featured team project — NEXUSENA Football Intelligence
 
 [![Nine genuine Power BI report views from the Football Intelligence team project](https://raw.githubusercontent.com/senanurcetin/football-player-performance-analysis/main/docs/assets/screenshots/NEXUS_Football_Page_Gallery.png)](https://github.com/senanurcetin/football-player-performance-analysis/tree/main/docs/assets/screenshots)
 
@@ -41,9 +41,9 @@ The first two visuals are genuine application screenshots; the APTOS panel is a 
 
 ## Industrial AI research demo — Vision2DCS
 
-[![NEXUS Vision2DCS offline P&ID and instrument-tag engineering workspace](https://raw.githubusercontent.com/senanurcetin/Vision2DCS/main/docs/assets/nexus-workspace-desktop.png)](https://github.com/senanurcetin/Vision2DCS)
+[![NEXUSENA Vision2DCS offline P&ID and instrument-tag engineering workspace](https://raw.githubusercontent.com/senanurcetin/Vision2DCS/main/docs/assets/nexusena-workspace-desktop.png)](https://github.com/senanurcetin/Vision2DCS)
 
-**[Vision2DCS](https://github.com/senanurcetin/Vision2DCS)** is an active, **non-commercial NEXUS engineering research demo**: an offline human-reviewed P&ID tag workflow, React Flow signal-topology visualization, illustrative Siemens PCS 7 / ABB 800xA exports, local alarm education and seeded image degradation.
+**[Vision2DCS](https://github.com/senanurcetin/Vision2DCS)** is an active, **non-commercial NEXUSENA engineering research demo**: an offline human-reviewed P&ID tag workflow, React Flow signal-topology visualization, illustrative Siemens PCS 7 / ABB 800xA exports, local alarm education and seeded image degradation.
 
 **Measured boundary:** the real Tesseract 5.3.4 OCR experiment on **10 synthetic drawings** produced tag-detection precision **52.94%**, recall **19.15%** and F1 **28.13%**. Those are **not Gemini results** and do not establish generalization to independently drafted plant P&IDs or certified vendor imports. The public demo performs no paid inference or OT commands.
 
@@ -72,7 +72,7 @@ The first two visuals are genuine application screenshots; the APTOS panel is a 
 
 1. [Visual QC Project](https://github.com/senanurcetin/visual-qc-project): embedding-RAG assistant benchmarked against a keyword baseline and a no-retrieval control
 2. [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot)
-3. [Vision2DCS](https://github.com/senanurcetin/Vision2DCS): NEXUS P&ID-to-HMI **research demo**; reviewed-only conceptual DCS exports, synthetic alarm/scan exercises, source-hashed evaluation and a measured **Tesseract tag-only** baseline (not measured Gemini extraction accuracy). [Offline demo](https://vision2dcs-nexus-demo.vercel.app/) · [Evidence](https://github.com/senanurcetin/Vision2DCS/blob/main/docs/DEMO_EVIDENCE_MATRIX.md)
+3. [Vision2DCS](https://github.com/senanurcetin/Vision2DCS): NEXUSENA P&ID-to-HMI **research demo**; reviewed-only conceptual DCS exports, synthetic alarm/scan exercises, source-hashed evaluation and a measured **Tesseract tag-only** baseline (not measured Gemini extraction accuracy). [Offline demo](https://vision2dcs-nexus-demo.vercel.app/) · [Evidence](https://github.com/senanurcetin/Vision2DCS/blob/main/docs/DEMO_EVIDENCE_MATRIX.md)
 4. [OT-Sentinel](https://github.com/senanurcetin/ot-sentinel): explainable OT anomaly triage; the detector is evaluated on the public BATADAL attack benchmark and the LLM only explains
 
 ### Analytics Engineering and BI

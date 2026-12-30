@@ -8,7 +8,7 @@ A professional reviewer should be able to determine within two minutes: **what t
 
 For each *featured* public repo, check: (1) honest one-paragraph summary, (2) working paths to real method and code evidence, (3) explicitly scoped metrics and baselines, (4) install/verify instructions with costs/secrets flagged, (5) upstream/team/source licensing, (6) security/deployment limits, (7) document version/date, (8) readable root navigation and cross-project profile consistency.
 
-**Do not apply a blanket template to training exercises or upstream forks.** Do not overwrite upstream licenses, create artificial green CI, or commit sensitive runtime configuration. GitHub is a publication/backup surface for NEXUS-Jarvis; local C:\NEXUS-AI is outside this documentation effort.
+**Do not apply a blanket template to training exercises or upstream forks.** Do not overwrite upstream licenses, create artificial green CI, or commit sensitive runtime configuration. GitHub is a publication/backup surface for NEXUSENA-Jarvis; local C:\NEXUS-AI is outside this documentation effort.
 
 ## Inventory and prioritization
 
@@ -20,7 +20,7 @@ A GitHub repository search returned **122 results over two pages (100 + 22)** on
 | P1 | Flagship DS/AI/BI/industrial public work | Evaluate each root README and surface existing technical evidence |
 | P2 | Supporting applied projects and demos | Check truthful scope, setup and contracts without creating paperwork for its own sake |
 | P3 | Upstream contribution forks and course assignments | Respect original authors; preserve course purpose rather than suggesting original products |
-| Excluded | Private code, commercial-sensitive sources, active local-only NEXUS-Jarvis | No public publishing, credentials, release/deployment or local code modification |
+| Excluded | Private code, commercial-sensitive sources, active local-only NEXUSENA-Jarvis | No public publishing, credentials, release/deployment or local code modification |
 
 ## Inspected repositories and change record
 
@@ -30,8 +30,8 @@ A GitHub repository search returned **122 results over two pages (100 + 22)** on
 | --- | --- |
 | [Smart Factory](https://github.com/senanurcetin/smart-factory-app) | Distinguish AI4I classifier from C-MAPSS regression, data contracts and deployed-SHA checks |
 | [Visual QC](https://github.com/senanurcetin/visual-qc-project) | Separate CV, perturbation tests, RAG benchmarking and synthetic line UI |
-| [NEXUS DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence) | Front-load Community candidate/release gate/dated build evidence; keep commercial readiness unclaimed |
-| [NEXUS Commerce Intelligence](https://github.com/senanurcetin/nexus-commerce-intelligence) | Navigate architecture, KPI dictionary, source coverage, independent Olist vs synthetic commerce analysis |
+| [NEXUSENA DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence) | Front-load Community candidate/release gate/dated build evidence; keep commercial readiness unclaimed |
+| [NEXUSENA Commerce Intelligence](https://github.com/senanurcetin/nexus-commerce-intelligence) | Navigate architecture, KPI dictionary, source coverage, independent Olist vs synthetic commerce analysis |
 | [Football Intelligence](https://github.com/senanurcetin/football-player-performance-analysis) | Link source provenance, current PBIP status, evaluation, screenshots and reproduction |
 
 **Protected-branch changes merged after required checks:**
@@ -59,13 +59,13 @@ Documentation-only changes do not warrant automatically running expensive CI job
 
 ## Continuation audit — GitHub metadata and documentation quality (2 November 2026)
 
-This continuation changed repository presentation and corrected the metadata **source of truth**, without modifying application code or the private NEXUS-Jarvis checkout.
+This continuation changed repository presentation and corrected the metadata **source of truth**, without modifying application code or the private NEXUSENA-Jarvis checkout.
 
 - **Cross-repository link inventory:** 16 selected public repository root READMEs were compared to their default-branch Git trees; **422 relative links** were examined. No missing file/directory target was identified. One slash-prefixed Ops-Copilot path (`/developer-tools/github-actions`) was recognized as a **web route**, not a missing repository file. Same-page section fragments were separately checked in eight leading repos, with no missing target found under the heading-based check. External URLs and all deeper documents were **not** exhaustively crawled.
 - **Excel/CSV data governance:** [PR #10](https://github.com/senanurcetin/excel-csv-reporting-automation/pull/10) merged; added contribution and security policies, and disclosed the absence of a repository-level license without inventing one. Eleven relative links across the change were checked; this was a documentation change, not a security certification.
-- **Live About descriptions updated:** [profile](https://github.com/senanurcetin), [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot), [Vision2DCS](https://github.com/senanurcetin/Vision2DCS), [OT-Sentinel](https://github.com/senanurcetin/ot-sentinel), [Football Intelligence](https://github.com/senanurcetin/football-player-performance-analysis), [NEXUS DevOps](https://github.com/senanurcetin/nexus-devops-intelligence), [NEXUS Commerce](https://github.com/senanurcetin/nexus-commerce-intelligence), and [Excel/CSV](https://github.com/senanurcetin/excel-csv-reporting-automation) — using authenticated GitHub CLI, then querying repository metadata.
-- **Live topic/homepage changes:** reclassified OT-Sentinel and Vision2DCS from archival tags to `research-demo`; populated NEXUS DevOps Topics; set the verified portfolio case-study homepage for Football and the documented offline-demo homepage for Vision2DCS. GitHub user bio, location, company and account visibility were not changed.
-- **Canonical metadata repaired:** [repository metadata manifest](../config/repository-metadata.json) now contains **18 entries: 17 selected portfolio repositories plus the GitHub profile**. Removed obsolete E-commerce and Greenweez top-level repository references, adding the unified NEXUS Commerce Intelligence repository and NEXUS DevOps Intelligence. Corrected stale Football and PlantLog preview paths, updated synthetic research images, and marked additional real screenshot/figure candidates. See [repository finishing guide](REPOSITORY_FINISHING_GUIDE.md) for verified paths and the difference between candidate media and an uploaded GitHub Social Preview.
+- **Live About descriptions updated:** [profile](https://github.com/senanurcetin), [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot), [Vision2DCS](https://github.com/senanurcetin/Vision2DCS), [OT-Sentinel](https://github.com/senanurcetin/ot-sentinel), [Football Intelligence](https://github.com/senanurcetin/football-player-performance-analysis), [NEXUSENA DevOps](https://github.com/senanurcetin/nexus-devops-intelligence), [NEXUSENA Commerce](https://github.com/senanurcetin/nexus-commerce-intelligence), and [Excel/CSV](https://github.com/senanurcetin/excel-csv-reporting-automation) — using authenticated GitHub CLI, then querying repository metadata.
+- **Live topic/homepage changes:** reclassified OT-Sentinel and Vision2DCS from archival tags to `research-demo`; populated NEXUSENA DevOps Topics; set the verified portfolio case-study homepage for Football and the documented offline-demo homepage for Vision2DCS. GitHub user bio, location, company and account visibility were not changed.
+- **Canonical metadata repaired:** [repository metadata manifest](../config/repository-metadata.json) now contains **18 entries: 17 selected portfolio repositories plus the GitHub profile**. Removed obsolete E-commerce and Greenweez top-level repository references, adding the unified NEXUSENA Commerce Intelligence repository and NEXUSENA DevOps Intelligence. Corrected stale Football and PlantLog preview paths, updated synthetic research images, and marked additional real screenshot/figure candidates. See [repository finishing guide](REPOSITORY_FINISHING_GUIDE.md) for verified paths and the difference between candidate media and an uploaded GitHub Social Preview.
 
 **Manual UI boundary:** As checked through the authenticated GitHub API, the six existing pinned repositories are Fraud, Smart Factory, MS Capital, APTOS, Visual QC and Football. No pin order or item was changed. To substitute Ops-Copilot for Football (a proposed developer-tool emphasis), use the GitHub profile's **Customize your pins** dialog and save it. This is an editorial preference, not a hidden API operation. Social Preview media uploads also remain unperformed; linked candidate files do not prove a Social Preview setting.
 
@@ -79,7 +79,7 @@ CASMI26 molecular-identification research is added to the profile, reviewer path
 
 ## External link and homepage verification — 2 November 2026
 
-A further public-profile link audit cross-checked the six recruiter-facing Markdown entry points and both canonical JSON manifests, using read-only HEAD requests plus bounded GET fallbacks. The initial probes found a **reproducible 404** for the old NEXUS Commerce Intelligence GitHub homepage `https://senanur-cetin.vercel.app/projects/e-commerce`. The already-listed portfolio case-study URL `https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance` returned 200. **Action:** replaced the live GitHub homepage and updated the matching `config/repository-metadata.json` field.
+A further public-profile link audit cross-checked the six recruiter-facing Markdown entry points and both canonical JSON manifests, using read-only HEAD requests plus bounded GET fallbacks. The initial probes found a **reproducible 404** for the old NEXUSENA Commerce Intelligence GitHub homepage `https://senanur-cetin.vercel.app/projects/e-commerce`. The already-listed portfolio case-study URL `https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance` returned 200. **Action:** replaced the live GitHub homepage and updated the matching `config/repository-metadata.json` field.
 
 A new opt-in tool `python scripts/audit_public_links.py` was added to repeat this check without API tokens, repository modifications or scheduled CI. A subsequent run (6 workers, 5-second per-request timeout) probed **74 unique public HTTPS URLs** and classified **72 reachable**, **one Streamlit HTTP 303 redirect for manual review**, and **one LinkedIn HTTP 999 access restriction**. The earlier Kaggle 404 and APTOS sleep timeout were **not reproduced on that later run**, supporting the decision not to delete uncertain links. Results are snapshots from the checking device/network; they do not prove user-browser availability or application correctness.
 
