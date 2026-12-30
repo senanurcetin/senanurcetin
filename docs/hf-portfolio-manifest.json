@@ -316,7 +316,7 @@
       "evidence": "Six analysis labs cover controlled comparisons, source-quality summaries, UTC boundary cases, evidence matrices and document review.",
       "limitations": "Public demo uses fictional fixtures and is read-only. It is not a certified CMMS/EAM, does not connect to real assets and does not invent MTTR, MTBF or downtime metrics.",
       "repo_url": "https://github.com/senanurcetin/PlantLog-MERN",
-      "demo_url": "https://plantlog-nexus-demo.vercel.app/demo",
+      "demo_url": "https://plantlog-nexusena-demo.vercel.app/demo",
       "tags": [
         "asset management",
         "maintenance",
@@ -335,7 +335,7 @@
       "evidence": "Ten labelled synthetic P&IDs. Tesseract OCR baseline: precision 52.94%, recall 19.15% and tag F1 28.13%.",
       "limitations": "Synthetic research drawings and human review are required. Exports are not vendor-certified DCS imports and are not validated on live plant drawings.",
       "repo_url": "https://github.com/senanurcetin/Vision2DCS",
-      "demo_url": "https://vision2dcs-nexus-demo.vercel.app/",
+      "demo_url": "https://vision2dcs-nexusena-demo.vercel.app/",
       "tags": [
         "P&ID",
         "DCS",

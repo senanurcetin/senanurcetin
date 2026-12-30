@@ -22,8 +22,8 @@ DEMO_HOSTS = {
     "smart-factory-app.onrender.com",
     "ms-capital-market-forecasting-mfy6rngulq4fpaovzrhntf.streamlit.app",
     "visual-qc-project-pearl.vercel.app",
-    "vision2dcs-nexus-demo.vercel.app",
-    "plantlog-nexus-demo.vercel.app",
+    "vision2dcs-nexusena-demo.vercel.app",
+    "plantlog-nexusena-demo.vercel.app",
     "excel-csv-reporting-automation.vercel.app",
     "pypi.org",
 }
