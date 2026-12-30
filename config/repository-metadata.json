@@ -55,7 +55,7 @@
         "sports-analytics",
         "transfermarkt"
       ],
-      "social_preview": "docs/assets/screenshots/NEXUS_Football_Page_Gallery.png",
+      "social_preview": "docs/assets/screenshots/NEXUSENA_Football_Page_Gallery.png",
       "fork": true,
       "description": "Workintech collaborative football analytics fork: BigQuery, dbt, Power BI and time-aware valuation ML with upstream attribution.",
       "homepage": "https://senanur-cetin.vercel.app/projects/football-player-performance-analysis"
