@@ -190,7 +190,7 @@
     },
     {
       "id": "nexus-commerce-intelligence",
-      "title": "NEXUS Commerce Intelligence",
+      "title": "NEXUSENA Commerce Intelligence",
       "category": "Analytics Engineering",
       "source_kind": "original",
       "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
@@ -209,7 +209,7 @@
     },
     {
       "id": "nexus-devops-intelligence",
-      "title": "NEXUS DevOps Intelligence",
+      "title": "NEXUSENA DevOps Intelligence",
       "category": "Developer Tools",
       "source_kind": "original",
       "summary": "Read-only GitHub API explorer for Actions runs, pull requests and exact-commit check evidence, plus a reusable Marketplace action.",
@@ -227,7 +227,7 @@
     },
     {
       "id": "smart-factory-app",
-      "title": "NEXUS Smart Factory",
+      "title": "NEXUSENA Smart Factory",
       "category": "Industrial AI",
       "source_kind": "original",
       "summary": "Predictive-maintenance risk ranking on UCI AI4I, plus a separate NASA C-MAPSS remaining-useful-life regression study.",
@@ -464,7 +464,7 @@
       "source_repo": "https://github.com/senanurcetin/gs-quant"
     }
   ],
-  "collection_url": "https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation",
+  "collection_url": "https://huggingface.co/collections/senanurcetin/nexusena-applied-ml-validated-models-and-browser-demos-6af4d9199f49c3ca3ac9f6c8",
   "notes": [
     "All reported metrics are tied to their stated dataset, split and experiment; they are not directly comparable across projects.",
     "Portfolio demos are research or demonstration systems unless a repository explicitly documents a production deployment.",

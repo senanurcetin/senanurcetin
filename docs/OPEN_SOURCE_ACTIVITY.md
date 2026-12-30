@@ -104,7 +104,7 @@ An open PR is a proposed change, not an accepted or deployed upstream contributi
 
 ## Owned-project maintenance (separate evidence)
 
-Maintained public repositories include [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot), [NEXUS DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence), [Vision2DCS](https://github.com/senanurcetin/Vision2DCS), [PlantLog-MERN](https://github.com/senanurcetin/PlantLog-MERN), and [Fraud Risk Intelligence](https://github.com/senanurcetin/ieee-fraud-detection-analytics).
+Maintained public repositories include [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot), [NEXUSENA DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence), [Vision2DCS](https://github.com/senanurcetin/Vision2DCS), [PlantLog-MERN](https://github.com/senanurcetin/PlantLog-MERN), and [Fraud Risk Intelligence](https://github.com/senanurcetin/ieee-fraud-detection-analytics).
 
 Their own pull requests, tests, releases, documentation and maintenance show work on **owned** repositories, but do **not** increase the external merged-PR count. Third-party usage, package downloads, downstream dependency reach and independent maintainers must be demonstrated separately. Do not interpret a green CI badge, star count, owner-authored PR, or a pre-production demo as proof of real-world ecosystem adoption.
 

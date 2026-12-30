@@ -15,7 +15,7 @@
         "mlops",
         "streamlit"
       ],
-      "social_preview": "docs/assets/mscapital-research-dashboard.png"
+      "social_preview": "docs/assets/streamlit-overview-20261230.png"
     },
     {
       "name": "excel-csv-reporting-automation",
@@ -84,7 +84,7 @@
         "ot-security",
         "research-demo"
       ],
-      "social_preview": "docs/assets/nexus-dashboard-normal.png",
+      "social_preview": "docs/assets/nexusena-dashboard-normal.png",
       "description": "BATADAL-benchmarked OT anomaly detection research with synthetic telemetry and optional LLM explanation; no live plant control."
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "name": "Ops-Copilot",
-      "social_preview": "docs/assets/nexus-secom-case-study-desktop.png",
+      "social_preview": "docs/assets/nexusena-secom-case-study-desktop.png",
       "description": "Industrial RAG and SECOM research plus a separate read-only GitHub Actions REST API auditor; evidence-led demos, not safety control.",
       "topics": [
         "factory-operations",
@@ -122,7 +122,7 @@
     },
     {
       "name": "PlantLog-MERN",
-      "social_preview": "docs/screenshots/nexus-demo-overview.png",
+      "social_preview": "docs/screenshots/nexusena-demo-overview.png",
       "homepage": "https://plantlog-nexus-demo.vercel.app/demo",
       "description": "MERN industrial logbook research: synthetic read-only public demo and isolated local asset/maintenance backend; not live factory operations."
     },
@@ -133,7 +133,7 @@
     },
     {
       "name": "Vision2DCS",
-      "social_preview": "docs/assets/nexus-workspace-desktop.png",
+      "social_preview": "docs/assets/nexusena-workspace-desktop.png",
       "description": "Offline human-reviewed P&ID/HMI research demo with synthetic tag baselines; conceptual exports, not certified DCS integration.",
       "topics": [
         "automation-engineering",
