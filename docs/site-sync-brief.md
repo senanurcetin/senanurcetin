@@ -24,7 +24,7 @@ Canonical public site headline:
 6. `APTOS-2019-diabetic-retinopathy`
 7. `ot-sentinel`
 8. `football-player-performance-analysis`
-9. `nexus-commerce-intelligence`
+9. `nexusena-commerce-intelligence`
 
 Supporting industrial AI/developer-tool projects (`Ops-Copilot`, `Vision2DCS`) can appear after the flagship modeling case studies, with their research and readiness boundaries prominent. Historical industrial demonstrations (`ChemView`, `PlantLog-MERN`) remain in the secondary/archive collection. Do not label an active research project as abandoned merely because it is not a flagship.
 

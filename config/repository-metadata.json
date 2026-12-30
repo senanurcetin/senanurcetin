@@ -183,7 +183,7 @@
       ]
     },
     {
-      "name": "nexus-commerce-intelligence",
+      "name": "nexusena-commerce-intelligence",
       "description": "Commerce analytics research: governed source contracts, dbt/BigQuery models, KPI definitions, Power BI and separate Olist study.",
       "topics": [
         "analytics-engineering",

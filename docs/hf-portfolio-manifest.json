@@ -189,14 +189,14 @@
       ]
     },
     {
-      "id": "nexus-commerce-intelligence",
+      "id": "nexusena-commerce-intelligence",
       "title": "NEXUSENA Commerce Intelligence",
       "category": "Analytics Engineering",
       "source_kind": "original",
       "summary": "Governed dbt and BigQuery marts, reproducible Olist research, statistical analysis and editable Power BI reporting.",
       "evidence": "Olist study rebuilds 99,441 source orders, including 89,860 delivered orders. Weighted month-1 repeat rate is 0.48%; top 10 of 30,015 products contribute 3.46% of item GMV.",
       "limitations": "The seven-day forecast MAE (41.19) did not beat the seasonal-naive baseline (40.50). Synthetic marketing/finance analyses are kept separate from Olist public-data findings.",
-      "repo_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
+      "repo_url": "https://github.com/senanurcetin/nexusena-commerce-intelligence",
       "demo_url": "https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance",
       "tags": [
         "analytics engineering",

@@ -144,11 +144,11 @@
       ]
     },
     {
-      "repo": "nexus-commerce-intelligence",
+      "repo": "nexusena-commerce-intelligence",
       "role": "analytics engineering case study",
-      "repo_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
+      "repo_url": "https://github.com/senanurcetin/nexusena-commerce-intelligence",
       "demo_url": "https://senanur-cetin.vercel.app/projects/e-commerce-marketing-web-performance",
-      "release_url": "https://github.com/senanurcetin/nexus-commerce-intelligence",
+      "release_url": "https://github.com/senanurcetin/nexusena-commerce-intelligence",
       "thesis": "dbt Cloud, BigQuery, and Power BI pipeline turning raw e-commerce events and orders into BI-ready marts.",
       "metrics": [
         "4 BI-ready marts, 73 dbt tests, 57 DuckDB CI tests",
@@ -226,7 +226,7 @@
       "label": "Analytics Engineering and BI",
       "repos": [
         "ieee-fraud-detection-analytics",
-        "nexus-commerce-intelligence",
+        "nexusena-commerce-intelligence",
         "smart-factory-app"
       ]
     }
@@ -242,7 +242,7 @@
       "APTOS-2019-diabetic-retinopathy",
       "ot-sentinel",
       "football-player-performance-analysis",
-      "nexus-commerce-intelligence"
+      "nexusena-commerce-intelligence"
     ],
     "archive_projects_should_be_secondary": true,
     "do_not_claim_production_deployment": true

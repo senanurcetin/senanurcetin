@@ -83,7 +83,7 @@ BRIEFS = {
         "Vision2DCS", "Synthetic P&ID extraction research",
         ("P&ID", "Synthetic", "Human review"),
     ),
-    "nexus-commerce-intelligence": (
+    "nexusena-commerce-intelligence": (
         "NEXUSENA Commerce\nIntelligence", "Historical commerce analytics",
         ("dbt", "Power BI", "Cohorts"),
     ),
