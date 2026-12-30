@@ -11,7 +11,7 @@ Each of the 16 public non-fork repositories was inspected for a default-branch r
 | Public non-fork repository | Relative README links checked | Missing file / directory targets | Review classification |
 | --- | ---: | ---: | --- |
 | [GitHub profile](https://github.com/senanurcetin/senanurcetin) | 11 | 0 | Portfolio publication and cross-project navigation |
-| [NEXUSENA DevOps Intelligence](https://github.com/senanurcetin/nexus-devops-intelligence) | 60 | 0 | Read-only developer-tool MVP; release gates not equivalent to production |
+| [NEXUSENA DevOps Intelligence](https://github.com/senanurcetin/nexusena-devops-intelligence) | 60 | 0 | Read-only developer-tool MVP; release gates not equivalent to production |
 | [Ops-Copilot](https://github.com/senanurcetin/Ops-Copilot) | 18 | 0 | Industrial RAG, SECOM and separate GitHub API auditor |
 | [Vision2DCS](https://github.com/senanurcetin/Vision2DCS) | 21 | 0 | Synthetic, human-reviewed P&ID research demo |
 | [Excel/CSV Reporting](https://github.com/senanurcetin/excel-csv-reporting-automation) | 8 | 0 | Synthetic data pilot, documented security and contribution boundaries |
