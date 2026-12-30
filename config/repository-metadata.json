@@ -123,7 +123,7 @@
     {
       "name": "PlantLog-MERN",
       "social_preview": "docs/screenshots/nexusena-demo-overview.png",
-      "homepage": "https://plantlog-nexus-demo.vercel.app/demo",
+      "homepage": "https://plantlog-nexusena-demo.vercel.app/demo",
       "description": "MERN industrial logbook research: synthetic read-only public demo and isolated local asset/maintenance backend; not live factory operations."
     },
     {
@@ -144,7 +144,7 @@
         "research-demo",
         "vite"
       ],
-      "homepage": "https://vision2dcs-nexus-demo.vercel.app/"
+      "homepage": "https://vision2dcs-nexusena-demo.vercel.app/"
     },
     {
       "name": "GTM",
