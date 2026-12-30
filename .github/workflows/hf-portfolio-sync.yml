@@ -22,7 +22,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: nexus-project-portfolio-hf-sync
+  group: nexusena-project-portfolio-hf-sync
   cancel-in-progress: false
 
 jobs:

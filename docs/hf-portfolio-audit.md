@@ -54,7 +54,7 @@ These model cards were therefore retained rather than replaced with generic GitH
 | [APTOS Retinopathy Referral](https://huggingface.co/spaces/senanurcetin/aptos-retinopathy-referral) | APTOS | Existing browser demo; research only, not for clinical use. |
 | [GS Quant Risk](https://huggingface.co/spaces/senanurcetin/gs-quant-risk) | [Archived GitHub source](https://github.com/senanurcetin/gs-quant) | Space was publicly observed as running, but its source repository is archived. Do not label it a current active GitHub project without a source-parity review. |
 
-The account's existing [NEXUSENA Applied ML collection](https://huggingface.co/collections/senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation) currently contains six items: four models and two Spaces. It is missing the APTOS and Transfermarkt model repositories plus the APTOS and GS Quant Spaces. The publication workflow adds those four missing items and the new portfolio Space with duplicate-safe `exists_ok=True` calls. It never removes existing collection items.
+The account's existing [NEXUSENA Applied ML collection](https://huggingface.co/collections/senanurcetin/nexusena-applied-ml-validated-models-and-browser-demos-6af4d9199f49c3ca3ac9f6c8) currently contains six items: four models and two Spaces. It is missing the APTOS and Transfermarkt model repositories plus the APTOS and GS Quant Spaces. The publication workflow adds those four missing items and the new portfolio Space with duplicate-safe `exists_ok=True` calls. It never removes existing collection items.
 
 ## Missing publication candidate
 
@@ -64,7 +64,7 @@ This is a candidate for a new model repository, but the artifact is a Python pic
 
 ## New static portfolio Space prepared in this branch
 
-Target: [`senanurcetin/nexus-project-portfolio`](https://huggingface.co/spaces/senanurcetin/nexus-project-portfolio)
+Target: [`senanurcetin/nexusena-project-portfolio`](https://huggingface.co/spaces/senanurcetin/nexusena-project-portfolio)
 
 - Static HTML Space; no Gradio/Docker compute required.
 - Lists 17 active original public projects and one separately attributed collaborative fork.
@@ -87,7 +87,7 @@ The owner-level encrypted NEXUSENA keystore at `%LOCALAPPDATA%\\NEXUSENA\\keysto
 
 The local GitHubDev configuration allowlists only `senanurcetin/claude-code-workflows`, `senanurcetin/ChemView` and `senanurcetin/PlantLog-MERN`. Its signed policy expired on 2026-11-19 and does not authorize `senanurcetin/senanurcetin`. The current GitHub connector was used for the portfolio branch and PR instead; no local policy was bypassed.
 
-The refreshed GitHub search returned 125 repositories across two pages, including 31 active public repositories. The portfolio now includes 17 original public projects and one separately attributed collaborative fork. Twelve upstream library forks and the profile README repository are excluded from the independent-project count. PR #55 was merged on 2026-12-05 as commit `d5c863ef136097a32294c4e0f86fd31f57d0c9ca`. The merged main-branch run passed portfolio validation and Docs Check. Its Hugging Face publish job checked for the `HF_TOKEN` Actions secret, found no usable write credential, and skipped checkout/build/upload. A subsequent read-only Hub query still returned not found for `senanurcetin/nexus-project-portfolio`; the existing collection remained at six items. No model weights, model cards, Spaces or collection entries were modified on Hugging Face.
+The refreshed GitHub search returned 125 repositories across two pages, including 31 active public repositories. The portfolio now includes 17 original public projects and one separately attributed collaborative fork. Twelve upstream library forks and the profile README repository are excluded from the independent-project count. PR #55 was merged on 2026-12-05 as commit `d5c863ef136097a32294c4e0f86fd31f57d0c9ca`. The merged main-branch run passed portfolio validation and Docs Check. Its Hugging Face publish job checked for the `HF_TOKEN` Actions secret, found no usable write credential, and skipped checkout/build/upload. A subsequent read-only Hub query still returned not found for `senanurcetin/nexusena-project-portfolio`; the existing collection remained at six items. No model weights, model cards, Spaces or collection entries were modified on Hugging Face.
 
 ## Required user action
 
@@ -99,6 +99,6 @@ After reviewing and merging the pull request:
 2. In the GitHub profile repository, open **Settings → Secrets and variables → Actions**.
 3. Add a repository secret named `HF_TOKEN`.
 4. Open **Actions → Hugging Face Portfolio Sync → Run workflow**.
-5. Verify that [the new Space](https://huggingface.co/spaces/senanurcetin/nexus-project-portfolio) contains the expected three files and reaches the Running state.
+5. Verify that [the new Space](https://huggingface.co/spaces/senanurcetin/nexusena-project-portfolio) contains the expected three files and reaches the Running state.
 
 Do not paste the token into chat, an issue, a commit or a source file.

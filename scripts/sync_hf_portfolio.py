@@ -8,8 +8,8 @@ from pathlib import Path
 from huggingface_hub import HfApi, add_collection_item, get_collection
 
 ROOT = Path(__file__).resolve().parents[1]
-SPACE_ID = "senanurcetin/nexus-project-portfolio"
-COLLECTION_SLUG = "senanurcetin/nexus-applied-ml-industrial-ai-and-model-validation"
+SPACE_ID = "senanurcetin/nexusena-project-portfolio"
+COLLECTION_SLUG = "senanurcetin/nexusena-applied-ml-validated-models-and-browser-demos-6af4d9199f49c3ca3ac9f6c8"
 ALLOW = ["README.md", "index.html", "portfolio.json"]
 
 COLLECTION_ITEMS = [
@@ -23,7 +23,7 @@ COLLECTION_ITEMS = [
     ("senanurcetin/neu-steel-defect-demo", "space", "Six-class NEU-CLS browser demo; see the benchmark saturation caveat."),
     ("senanurcetin/aptos-retinopathy-referral", "space", "On-device retinal referral benchmark; research only, not for clinical use."),
     ("senanurcetin/gs-quant-risk", "space", "Existing VaR/expected-shortfall demo; its GitHub source repository is archived."),
-    ("senanurcetin/nexus-project-portfolio", "space", "Index of current GitHub projects, existing model cards and browser demos."),
+    ("senanurcetin/nexusena-project-portfolio", "space", "Index of current GitHub projects, existing model cards and browser demos."),
 ]
 
 
