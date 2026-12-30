@@ -2,7 +2,7 @@
 """Build genuine, screenshot-led GitHub Social Previews (1280x640).
 
 Uses ONLY the screenshots referenced in config/repository-metadata.json.
-Colors and typography follow nexus-web-v2: paper, ink, blue, and navy.
+Colors and typography follow nexusena-web-v2: paper, ink, blue, and navy.
 No charts, numerical claims, app screens, or UI content are invented.
 
 Dry run by default. Use --write --replace to regenerate older candidate files.

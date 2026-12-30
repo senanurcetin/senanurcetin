@@ -32,7 +32,7 @@ No GitHub Social Preview assets, repository About/Homepage settings, Power BI re
 
 | Repository | Merged implementation | Verification performed without CI | Remaining acceptance |
 | --- | --- | --- | --- |
-| [NEXUSENA web](https://github.com/senanurcetin/nexus-web-v2) | [#70](https://github.com/senanurcetin/nexus-web-v2/pull/70): previously scheduled or push-triggered hosted link-check/screenshot flows restricted to explicitly gated manual dispatch | Inspected all three affected GitHub workflow triggers and job gates | Live Vercel production SHA remained behind GitHub `main` during inspection; automated screenshot refresh is paused |
+| [NEXUSENA web](https://github.com/senanurcetin/nexusena-web-v2) | [#70](https://github.com/senanurcetin/nexusena-web-v2/pull/70): previously scheduled or push-triggered hosted link-check/screenshot flows restricted to explicitly gated manual dispatch | Inspected all three affected GitHub workflow triggers and job gates | Live Vercel production SHA remained behind GitHub `main` during inspection; automated screenshot refresh is paused |
 | [Smart Factory](https://github.com/senanurcetin/smart-factory-app) | [#14](https://github.com/senanurcetin/smart-factory-app/pull/14): real simulated, model-scored API readings now expose full ISO 8601 UTC timestamps in dashboard and CSV | Extracted embedded JavaScript and parsed it successfully; reviewed data/CSV tests and endpoint schema | Flask/Chromium runtime not re-executed; current Render release and genuine new screenshots unverified |
 | [Visual QC](https://github.com/senanurcetin/visual-qc-project) | [#43](https://github.com/senanurcetin/visual-qc-project/pull/43): readable Availability/Performance/Quality chart labels and current API response/failure state in real HMI | Embedded HMI JavaScript parsed in V8, three-source-file diff and real source bindings inspected | Vercel production commit not refreshed; screenshot/interaction acceptance pending |
 | [Football PBIR](https://github.com/senanurcetin/football-player-performance-analysis) | [#28](https://github.com/senanurcetin/football-player-performance-analysis/pull/28): eight more native Player Segmentation and Club/League chart source edits in both workspace and offline-demo | Verified all eight data-bound visual JSON documents and exact parity with production counterparts; Category/Y roles, chart type, typography and panel radius retained | Open, refresh and examine real Power BI Desktop report; no replacement screenshot available yet |
@@ -75,7 +75,7 @@ Ops-Copilot's source PNG is close to 1 MB. This is not automatically a site imag
 | P1 | Ops-Copilot, Vision2DCS, OT-Sentinel | Confirm actual interface captures, model/system boundaries and industrial safety disclaimers |
 | P1 | APTOS, Greenweez, Excel/CSV Reporting | Decide whether a genuine capture exists; keep illustrations explicitly labelled conceptual |
 | P2 | PlantLog, ChemView, GTM, Olist | Check archive/fork attribution, screenshot currency and missing share-card evidence |
-| Cross-cutting | GitHub profile, nexus-web-v2 | Match featured project links, covers and labels to actual routes and repository proof |
+| Cross-cutting | GitHub profile, nexusena-web-v2 | Match featured project links, covers and labels to actual routes and repository proof |
 
 ## Staged metadata proposals (not applied remotely)
 
