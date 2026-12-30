@@ -171,7 +171,7 @@
       ]
     },
     {
-      "name": "nexus-devops-intelligence",
+      "name": "nexusena-devops-intelligence",
       "description": "Read-only GitHub Actions and PR evidence explorer; self-hosted Community candidate with explicit release and production gates.",
       "topics": [
         "developer-tools",
