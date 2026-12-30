@@ -35,7 +35,7 @@ The first two visuals are genuine application screenshots; the APTOS panel is a 
 
 ## Featured team project — NEXUSENA Football Intelligence
 
-[![Nine genuine Power BI report views from the Football Intelligence team project](https://raw.githubusercontent.com/senanurcetin/football-player-performance-analysis/main/docs/assets/screenshots/NEXUS_Football_Page_Gallery.png)](https://github.com/senanurcetin/football-player-performance-analysis/tree/main/docs/assets/screenshots)
+[![Nine genuine Power BI report views from the Football Intelligence team project](https://raw.githubusercontent.com/senanurcetin/football-player-performance-analysis/main/docs/assets/screenshots/NEXUSENA_Football_Page_Gallery.png)](https://github.com/senanurcetin/football-player-performance-analysis/tree/main/docs/assets/screenshots)
 
 **Workintech training-team project.** Developed collaboratively during the educational program; the published repository also contains later extensions to the earlier shared dbt foundation. BigQuery, dbt, 13 Power BI pages and documented valuation modeling are shown with explicit upstream attribution. The captured report reflects historical imported data, not live match coverage; final drillthrough and refresh acceptance remain open. [Full case study](https://senanur-cetin.vercel.app/projects/football-player-performance-analysis) · [Contributions and provenance](https://github.com/senanurcetin/football-player-performance-analysis/blob/main/docs/ARCHITECTURE.md).
 
