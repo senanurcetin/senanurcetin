@@ -13,8 +13,8 @@ python scripts/sync_repository_metadata.py
 python scripts/sync_repository_metadata.py --apply
 
 # After reviewing the difference, optionally improve an existing description:
-python scripts/sync_repository_metadata.py --repo nexus-commerce-intelligence --overwrite
-python scripts/sync_repository_metadata.py --repo nexus-commerce-intelligence --overwrite --apply
+python scripts/sync_repository_metadata.py --repo nexusena-commerce-intelligence --overwrite
+python scripts/sync_repository_metadata.py --repo nexusena-commerce-intelligence --overwrite --apply
 ```
 
 The first `--apply` run is designed to fill Topics that are currently empty, **not** replace already-present labels or descriptions. `--overwrite` is intentionally explicit and should only be used after examining the proposed changes. Avoid renaming, changing visibility, or setting fictional live demo links. The script makes no CI, Git tag or release changes.
@@ -23,7 +23,7 @@ The first `--apply` run is designed to fill Topics that are currently empty, **n
 
 ## Current sequencing — Social Preview files verified, uploads pending
 
-The [12 October README/cover audit](README_COVER_AUDIT_2026-10-12.md) is retained as historical context, **not** the latest inventory. On **2 November 2026** the metadata manifest was checked against repository trees, the stale E-commerce and Greenweez top-level entries were replaced by the consolidated [NEXUSENA Commerce Intelligence](https://github.com/senanurcetin/nexus-commerce-intelligence) entry, and broken Football / PlantLog image paths were repaired. Updated research/demo images are identified below. GTM's `master` default branch is already recorded in the metadata manifest and matches the live repository setting; no GTM branch override is pending. **Image path validity does not mean the account's actual Social Preview settings have changed.**
+The [12 October README/cover audit](README_COVER_AUDIT_2026-10-12.md) is retained as historical context, **not** the latest inventory. On **2 November 2026** the metadata manifest was checked against repository trees, the stale E-commerce and Greenweez top-level entries were replaced by the consolidated [NEXUSENA Commerce Intelligence](https://github.com/senanurcetin/nexusena-commerce-intelligence) entry, and broken Football / PlantLog image paths were repaired. Updated research/demo images are identified below. GTM's `master` default branch is already recorded in the metadata manifest and matches the live repository setting; no GTM branch override is pending. **Image path validity does not mean the account's actual Social Preview settings have changed.**
 
 Create or approve preview artwork only after checking that it accurately represents the specific project (for example: APTOS image is a preprocessing research figure, and Vision2DCS uses synthetic P&ID examples). No screenshot should be labelled as a live customer or industrial deployment.
 
@@ -63,7 +63,7 @@ Upload the **matching generated 1280 × 640 PNG card** for each repository throu
 | Smart Factory | [Factory dashboard](https://github.com/senanurcetin/smart-factory-app/blob/main/docs/assets/smart-factory-dashboard.png) | Simulated process dashboard | [`smart-factory-app.png`](../assets/social-previews/smart-factory-app.png) | [Settings](https://github.com/senanurcetin/smart-factory-app/settings) |
 | Visual QC | [QC dashboard](https://github.com/senanurcetin/visual-qc-project/blob/main/docs/assets/visual-qc-dashboard.png) | Simulated line interface | [`visual-qc-project.png`](../assets/social-previews/visual-qc-project.png) | [Settings](https://github.com/senanurcetin/visual-qc-project/settings) |
 | OT-Sentinel | [NEXUSENA normal-operation dashboard](https://github.com/senanurcetin/ot-sentinel/blob/main/docs/assets/nexusena-dashboard-normal.png) | Synthetic OT telemetry | [`ot-sentinel.png`](../assets/social-previews/ot-sentinel.png) | [Settings](https://github.com/senanurcetin/ot-sentinel/settings) |
-| NEXUSENA Commerce | [Olist cohort analysis](https://github.com/senanurcetin/nexus-commerce-intelligence/blob/main/docs/advanced-analysis/cohort_retention.png) | Historical analytical figure, not UI | [`nexus-commerce-intelligence.png`](../assets/social-previews/nexus-commerce-intelligence.png) | [Settings](https://github.com/senanurcetin/nexus-commerce-intelligence/settings) |
+| NEXUSENA Commerce | [Olist cohort analysis](https://github.com/senanurcetin/nexusena-commerce-intelligence/blob/main/docs/advanced-analysis/cohort_retention.png) | Historical analytical figure, not UI | [`nexusena-commerce-intelligence.png`](../assets/social-previews/nexusena-commerce-intelligence.png) | [Settings](https://github.com/senanurcetin/nexusena-commerce-intelligence/settings) |
 | Football | [Power BI report gallery](https://github.com/senanurcetin/football-player-performance-analysis/blob/main/docs/assets/screenshots/NEXUS_Football_Page_Gallery.png) | Historical team-project BI screenshots | [`football-player-performance-analysis.png`](../assets/social-previews/football-player-performance-analysis.png) | [Settings](https://github.com/senanurcetin/football-player-performance-analysis/settings) |
 | Ops-Copilot | [SECOM case study](https://github.com/senanurcetin/Ops-Copilot/blob/main/docs/assets/nexusena-secom-case-study-desktop.png) | Public case-study screenshot | [`Ops-Copilot.png`](../assets/social-previews/Ops-Copilot.png) | [Settings](https://github.com/senanurcetin/Ops-Copilot/settings) |
 | PlantLog | [Guest overview](https://github.com/senanurcetin/PlantLog-MERN/blob/main/docs/screenshots/nexusena-demo-overview.png) | Synthetic guest demo | [`PlantLog-MERN.png`](../assets/social-previews/PlantLog-MERN.png) | [Settings](https://github.com/senanurcetin/PlantLog-MERN/settings) |
