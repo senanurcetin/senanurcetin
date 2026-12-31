@@ -216,7 +216,7 @@
       "evidence": "Bounded, source-linked workflow and PR samples with explicit partial/unknown states; the Marketplace action summarizes exact-SHA checks without requiring npm installation.",
       "limitations": "Read-only by design. Samples are bounded and must not be interpreted as a repository-wide reliability rate or service-level agreement.",
       "repo_url": "https://github.com/senanurcetin/nexusena-devops-intelligence",
-      "demo_url": "https://github.com/marketplace/actions/nexus-commit-checks",
+      "demo_url": "https://github.com/marketplace/actions/nexusena-commit-checks",
       "tags": [
         "DevOps",
         "GitHub Actions",
